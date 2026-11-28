@@ -190,7 +190,7 @@ The dashboard has 8 pages. Below, each page is explained in plain words: what it
 
 **How to read it.**
 - The bigger the fine, the more often it is challenged: **6%** of fines under €100k, but **47%** of fines of €10M or more.
-- The court almost always agrees with the CNIL: of the 40 cases already judged, **35 sanctions were confirmed, 4 fines were reduced and only 1 was cancelled** (Google, in 2016).
+- The court almost always agrees with the CNIL: of the 40 cases already judged, 35 sanctions were confirmed, 4 fines were reduced and only 1 was cancelled (Google, in 2016). A 41st appeal (Groupe Canal+) is still pending.
 - In total, appeals lowered the fines by only about **5%**. Almost all of it comes from one case: Amazon France Logistique, whose fine went from €32M to €15M.
 - A court decision takes about **21 months**.
 
