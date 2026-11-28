@@ -1,0 +1,983 @@
+decision_id,date,year,regime,org_category,sector,simplified_procedure,decision_type,amount_eur,theme_code,theme
+CNIL-0016,2026-04-02,2026,GDPR,Company,Retail,1,Amende,7500.0,th_video,Video surveillance
+CNIL-0016,2026-04-02,2026,GDPR,Company,Retail,1,Amende,7500.0,th_minimisation,Data minimisation
+CNIL-0016,2026-04-02,2026,GDPR,Company,Retail,1,Amende,7500.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0016,2026-04-02,2026,GDPR,Company,Retail,1,Amende,7500.0,th_dpia,Impact assessment (DPIA)
+CNIL-0016,2026-04-02,2026,GDPR,Company,Retail,1,Amende,7500.0,th_processor,Processors
+CNIL-0013,2026-03-26,2026,GDPR,Company,Retail,1,Amende,15000.0,th_cookies,Cookies
+CNIL-0013,2026-03-26,2026,GDPR,Company,Retail,1,Amende,15000.0,th_data_subject_rights,Data subject rights
+CNIL-0013,2026-03-26,2026,GDPR,Company,Retail,1,Amende,15000.0,th_retention,Retention period
+CNIL-0013,2026-03-26,2026,GDPR,Company,Retail,1,Amende,15000.0,th_information,Information / transparency
+CNIL-0013,2026-03-26,2026,GDPR,Company,Retail,1,Amende,15000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0014,2026-03-26,2026,GDPR,Company,Other services,1,Liquidation d'astreinte,850.0,th_cooperation,Cooperation with the CNIL
+CNIL-0015,2026-03-26,2026,GDPR,Company,Retail,1,Amende,3000.0,th_retention,Retention period
+CNIL-0015,2026-03-26,2026,GDPR,Company,Retail,1,Amende,3000.0,th_minimisation,Data minimisation
+CNIL-0015,2026-03-26,2026,GDPR,Company,Retail,1,Amende,3000.0,th_processor,Processors
+CNIL-0011,2026-03-12,2026,GDPR,Public sector,Public sector,0,Rappel à l'ordre,,th_security,Data security
+CNIL-0011,2026-03-12,2026,GDPR,Public sector,Public sector,0,Rappel à l'ordre,,th_retention,Retention period
+CNIL-0011,2026-03-12,2026,GDPR,Public sector,Public sector,0,Rappel à l'ordre,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0012,2026-03-12,2026,GDPR,Company,Retail,1,Amende,5000.0,th_data_subject_rights,Data subject rights
+CNIL-0012,2026-03-12,2026,GDPR,Company,Retail,1,Amende,5000.0,th_information,Information / transparency
+CNIL-0009,2026-03-05,2026,GDPR,Political & non-profit,Political & non-profit,1,Amende,6000.0,th_security,Data security
+CNIL-0009,2026-03-05,2026,GDPR,Political & non-profit,Political & non-profit,1,Amende,6000.0,th_information,Information / transparency
+CNIL-0010,2026-03-05,2026,GDPR,Political & non-profit,Political & non-profit,1,Liquidation d'astreinte,5100.0,th_cooperation,Cooperation with the CNIL
+CNIL-0007,2026-02-05,2026,GDPR,Health practitioner,Health practitioner,1,Liquidation d'astreinte,1000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0008,2026-02-05,2026,GDPR,Legal profession,Legal profession,1,Liquidation d'astreinte,1000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0005,2026-01-29,2026,GDPR,Public sector,Public sector,1,Amende,20000.0,th_security,Data security
+CNIL-0005,2026-01-29,2026,GDPR,Public sector,Public sector,1,Amende,20000.0,th_video,Video surveillance
+CNIL-0005,2026-01-29,2026,GDPR,Public sector,Public sector,1,Amende,20000.0,th_information,Information / transparency
+CNIL-0005,2026-01-29,2026,GDPR,Public sector,Public sector,1,Amende,20000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0006,2026-01-29,2026,GDPR,Political & non-profit,Political & non-profit,1,Amende,10000.0,th_video,Video surveillance
+CNIL-0006,2026-01-29,2026,GDPR,Political & non-profit,Political & non-profit,1,Amende,10000.0,th_information,Information / transparency
+CNIL-0006,2026-01-29,2026,GDPR,Political & non-profit,Political & non-profit,1,Amende,10000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0004,2026-01-22,2026,GDPR,Public sector,Public sector,0,Amende,5000000.0,th_security,Data security
+CNIL-0003,2026-01-15,2026,GDPR,Political & non-profit,Political & non-profit,1,Amende,2000.0,th_data_subject_rights,Data subject rights
+CNIL-0003,2026-01-15,2026,GDPR,Political & non-profit,Political & non-profit,1,Amende,2000.0,th_information,Information / transparency
+CNIL-0001,2026-01-08,2026,GDPR,Company,Telecoms,0,Amende,27000000.0,th_security,Data security
+CNIL-0001,2026-01-08,2026,GDPR,Company,Telecoms,0,Amende,27000000.0,th_breach_notification,Breach notification
+CNIL-0001,2026-01-08,2026,GDPR,Company,Telecoms,0,Amende,27000000.0,th_retention,Retention period
+CNIL-0002,2026-01-08,2026,GDPR,Company,Telecoms,0,Amende,15000000.0,th_security,Data security
+CNIL-0002,2026-01-08,2026,GDPR,Company,Telecoms,0,Amende,15000000.0,th_breach_notification,Breach notification
+CNIL-0099,2025-12-31,2025,GDPR,Public sector,Public sector,1,Amende,20000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0095,2025-12-30,2025,GDPR,Company,Retail,1,Amende,5000.0,th_video,Video surveillance
+CNIL-0095,2025-12-30,2025,GDPR,Company,Retail,1,Amende,5000.0,th_information,Information / transparency
+CNIL-0095,2025-12-30,2025,GDPR,Company,Retail,1,Amende,5000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0096,2025-12-30,2025,GDPR,Company,Transport & logistics,1,Amende,10000.0,th_security,Data security
+CNIL-0096,2025-12-30,2025,GDPR,Company,Transport & logistics,1,Amende,10000.0,th_video,Video surveillance
+CNIL-0096,2025-12-30,2025,GDPR,Company,Transport & logistics,1,Amende,10000.0,th_retention,Retention period
+CNIL-0096,2025-12-30,2025,GDPR,Company,Transport & logistics,1,Amende,10000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0097,2025-12-30,2025,GDPR,Health practitioner,Health practitioner,1,Rappel à l'ordre,,th_cooperation,Cooperation with the CNIL
+CNIL-0098,2025-12-30,2025,GDPR,Company,Other services,0,Amende,3500000.0,th_cookies,Cookies
+CNIL-0098,2025-12-30,2025,GDPR,Company,Other services,0,Amende,3500000.0,th_security,Data security
+CNIL-0098,2025-12-30,2025,GDPR,Company,Other services,0,Amende,3500000.0,th_information,Information / transparency
+CNIL-0098,2025-12-30,2025,GDPR,Company,Other services,0,Amende,3500000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0098,2025-12-30,2025,GDPR,Company,Other services,0,Amende,3500000.0,th_dpia,Impact assessment (DPIA)
+CNIL-0091,2025-12-29,2025,GDPR,Company,Media & publishing,1,Amende,5000.0,th_cookies,Cookies
+CNIL-0091,2025-12-29,2025,GDPR,Company,Media & publishing,1,Amende,5000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0092,2025-12-29,2025,GDPR,Company,Media & publishing,1,Amende,7000.0,th_cookies,Cookies
+CNIL-0092,2025-12-29,2025,GDPR,Company,Media & publishing,1,Amende,7000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0093,2025-12-29,2025,GDPR,Company,Retail,1,Amende,6000.0,th_video,Video surveillance
+CNIL-0093,2025-12-29,2025,GDPR,Company,Retail,1,Amende,6000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0093,2025-12-29,2025,GDPR,Company,Retail,1,Amende,6000.0,th_minimisation,Data minimisation
+CNIL-0094,2025-12-29,2025,GDPR,Company,Tech & online services,0,Amende,270000.0,th_cookies,Cookies
+CNIL-0094,2025-12-29,2025,GDPR,Company,Tech & online services,0,Amende,270000.0,th_security,Data security
+CNIL-0094,2025-12-29,2025,GDPR,Company,Tech & online services,0,Amende,270000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0094,2025-12-29,2025,GDPR,Company,Tech & online services,0,Amende,270000.0,th_sensitive_data,Sensitive data
+CNIL-0090,2025-12-22,2025,GDPR,Company,Tech & online services,0,Amende,1700000.0,th_security,Data security
+CNIL-0085,2025-12-18,2025,GDPR,Company,Marketing & data brokers,1,Amende,20000.0,th_security,Data security
+CNIL-0085,2025-12-18,2025,GDPR,Company,Marketing & data brokers,1,Amende,20000.0,th_prospecting,Direct marketing
+CNIL-0085,2025-12-18,2025,GDPR,Company,Marketing & data brokers,1,Amende,20000.0,th_retention,Retention period
+CNIL-0085,2025-12-18,2025,GDPR,Company,Marketing & data brokers,1,Amende,20000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0086,2025-12-18,2025,GDPR,Company,Tech & online services,1,Amende,15000.0,th_security,Data security
+CNIL-0086,2025-12-18,2025,GDPR,Company,Tech & online services,1,Amende,15000.0,th_prospecting,Direct marketing
+CNIL-0086,2025-12-18,2025,GDPR,Company,Tech & online services,1,Amende,15000.0,th_information,Information / transparency
+CNIL-0086,2025-12-18,2025,GDPR,Company,Tech & online services,1,Amende,15000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0087,2025-12-18,2025,GDPR,Company,Marketing & data brokers,1,Amende,6000.0,th_data_subject_rights,Data subject rights
+CNIL-0088,2025-12-18,2025,GDPR,Company,Other services,1,Amende,7000.0,th_data_subject_rights,Data subject rights
+CNIL-0088,2025-12-18,2025,GDPR,Company,Other services,1,Amende,7000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0089,2025-12-18,2025,GDPR,Company,Other services,1,Amende,2000.0,th_cookies,Cookies
+CNIL-0089,2025-12-18,2025,GDPR,Company,Other services,1,Amende,2000.0,th_information,Information / transparency
+CNIL-0089,2025-12-18,2025,GDPR,Company,Other services,1,Amende,2000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0083,2025-12-15,2025,GDPR,Company,Tech & online services,1,Amende,15000.0,th_security,Data security
+CNIL-0084,2025-12-15,2025,GDPR,Company,Retail,1,Amende,8000.0,th_video,Video surveillance
+CNIL-0084,2025-12-15,2025,GDPR,Company,Retail,1,Amende,8000.0,th_retention,Retention period
+CNIL-0084,2025-12-15,2025,GDPR,Company,Retail,1,Amende,8000.0,th_minimisation,Data minimisation
+CNIL-0084,2025-12-15,2025,GDPR,Company,Retail,1,Amende,8000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0074,2025-12-11,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,5500.0,th_data_subject_rights,Data subject rights
+CNIL-0074,2025-12-11,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,5500.0,th_information,Information / transparency
+CNIL-0074,2025-12-11,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,5500.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0074,2025-12-11,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,5500.0,th_processor,Processors
+CNIL-0075,2025-12-11,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,2500.0,th_information,Information / transparency
+CNIL-0076,2025-12-11,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,5000.0,th_security,Data security
+CNIL-0076,2025-12-11,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,5000.0,th_prospecting,Direct marketing
+CNIL-0076,2025-12-11,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,5000.0,th_data_subject_rights,Data subject rights
+CNIL-0076,2025-12-11,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,5000.0,th_information,Information / transparency
+CNIL-0076,2025-12-11,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,5000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0077,2025-12-11,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,2500.0,th_prospecting,Direct marketing
+CNIL-0077,2025-12-11,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,2500.0,th_information,Information / transparency
+CNIL-0077,2025-12-11,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,2500.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0078,2025-12-11,2025,GDPR,Company,Other services,1,Amende,5000.0,th_cookies,Cookies
+CNIL-0078,2025-12-11,2025,GDPR,Company,Other services,1,Amende,5000.0,th_information,Information / transparency
+CNIL-0078,2025-12-11,2025,GDPR,Company,Other services,1,Amende,5000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0079,2025-12-11,2025,GDPR,Company,Marketing & data brokers,1,Liquidation d'astreinte,3000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0080,2025-12-11,2025,GDPR,Company,Marketing & data brokers,0,Amende,1000000.0,th_retention,Retention period
+CNIL-0080,2025-12-11,2025,GDPR,Company,Marketing & data brokers,0,Amende,1000000.0,th_processor,Processors
+CNIL-0080,2025-12-11,2025,GDPR,Company,Marketing & data brokers,0,Amende,1000000.0,th_records,Records of processing
+CNIL-0081,2025-12-11,2025,GDPR,Company,Other services,1,Amende,20000.0,th_prospecting,Direct marketing
+CNIL-0081,2025-12-11,2025,GDPR,Company,Other services,1,Amende,20000.0,th_data_subject_rights,Data subject rights
+CNIL-0081,2025-12-11,2025,GDPR,Company,Other services,1,Amende,20000.0,th_information,Information / transparency
+CNIL-0081,2025-12-11,2025,GDPR,Company,Other services,1,Amende,20000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0082,2025-12-11,2025,GDPR,Public sector,Public sector,1,Amende,20000.0,th_security,Data security
+CNIL-0082,2025-12-11,2025,GDPR,Public sector,Public sector,1,Amende,20000.0,th_data_subject_rights,Data subject rights
+CNIL-0082,2025-12-11,2025,GDPR,Public sector,Public sector,1,Amende,20000.0,th_minimisation,Data minimisation
+CNIL-0082,2025-12-11,2025,GDPR,Public sector,Public sector,1,Amende,20000.0,th_information,Information / transparency
+CNIL-0082,2025-12-11,2025,GDPR,Public sector,Public sector,1,Amende,20000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0073,2025-12-08,2025,GDPR,Company,Retail,1,Amende,20000.0,th_security,Data security
+CNIL-0073,2025-12-08,2025,GDPR,Company,Retail,1,Amende,20000.0,th_video,Video surveillance
+CNIL-0073,2025-12-08,2025,GDPR,Company,Retail,1,Amende,20000.0,th_retention,Retention period
+CNIL-0073,2025-12-08,2025,GDPR,Company,Retail,1,Amende,20000.0,th_minimisation,Data minimisation
+CNIL-0073,2025-12-08,2025,GDPR,Company,Retail,1,Amende,20000.0,th_information,Information / transparency
+CNIL-0073,2025-12-08,2025,GDPR,Company,Retail,1,Amende,20000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0073,2025-12-08,2025,GDPR,Company,Retail,1,Amende,20000.0,th_dpia,Impact assessment (DPIA)
+CNIL-0073,2025-12-08,2025,GDPR,Company,Retail,1,Amende,20000.0,th_processor,Processors
+CNIL-0071,2025-12-04,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,5000.0,th_security,Data security
+CNIL-0071,2025-12-04,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,5000.0,th_data_subject_rights,Data subject rights
+CNIL-0071,2025-12-04,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,5000.0,th_retention,Retention period
+CNIL-0072,2025-12-04,2025,GDPR,Company,Retail,1,Amende,10000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0066,2025-11-27,2025,GDPR,Company,"Banking, insurance & payment",0,Amende,1500000.0,th_cookies,Cookies
+CNIL-0066,2025-11-27,2025,GDPR,Company,"Banking, insurance & payment",0,Amende,1500000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0067,2025-11-27,2025,GDPR,Company,Retail,0,Amende,500000.0,th_cookies,Cookies
+CNIL-0067,2025-11-27,2025,GDPR,Company,Retail,0,Amende,500000.0,th_information,Information / transparency
+CNIL-0067,2025-11-27,2025,GDPR,Company,Retail,0,Amende,500000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0068,2025-11-27,2025,GDPR,Company,Tech & online services,1,Non précisé,,th_security,Data security
+CNIL-0068,2025-11-27,2025,GDPR,Company,Tech & online services,1,Non précisé,,th_dpia,Impact assessment (DPIA)
+CNIL-0069,2025-11-27,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,8000.0,th_prospecting,Direct marketing
+CNIL-0069,2025-11-27,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,8000.0,th_data_subject_rights,Data subject rights
+CNIL-0069,2025-11-27,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,8000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0070,2025-11-27,2025,GDPR,Company,Health,0,Injonction,,th_dpia,Impact assessment (DPIA)
+CNIL-0070,2025-11-27,2025,GDPR,Company,Health,0,Injonction,,th_records,Records of processing
+CNIL-0064,2025-11-20,2025,GDPR,Company,Other services,1,Amende,10000.0,th_data_subject_rights,Data subject rights
+CNIL-0064,2025-11-20,2025,GDPR,Company,Other services,1,Amende,10000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0065,2025-11-20,2025,GDPR,Company,Marketing & data brokers,0,Amende,750000.0,th_cookies,Cookies
+CNIL-0065,2025-11-20,2025,GDPR,Company,Marketing & data brokers,0,Amende,750000.0,th_information,Information / transparency
+CNIL-0065,2025-11-20,2025,GDPR,Company,Marketing & data brokers,0,Amende,750000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0060,2025-11-13,2025,GDPR,Company,Retail,1,Amende,5000.0,th_cookies,Cookies
+CNIL-0060,2025-11-13,2025,GDPR,Company,Retail,1,Amende,5000.0,th_information,Information / transparency
+CNIL-0060,2025-11-13,2025,GDPR,Company,Retail,1,Amende,5000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0061,2025-11-13,2025,GDPR,Company,Other services,1,Amende,20000.0,th_security,Data security
+CNIL-0061,2025-11-13,2025,GDPR,Company,Other services,1,Amende,20000.0,th_video,Video surveillance
+CNIL-0061,2025-11-13,2025,GDPR,Company,Other services,1,Amende,20000.0,th_minimisation,Data minimisation
+CNIL-0061,2025-11-13,2025,GDPR,Company,Other services,1,Amende,20000.0,th_information,Information / transparency
+CNIL-0061,2025-11-13,2025,GDPR,Company,Other services,1,Amende,20000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0061,2025-11-13,2025,GDPR,Company,Other services,1,Amende,20000.0,th_dpia,Impact assessment (DPIA)
+CNIL-0061,2025-11-13,2025,GDPR,Company,Other services,1,Amende,20000.0,th_processor,Processors
+CNIL-0061,2025-11-13,2025,GDPR,Company,Other services,1,Amende,20000.0,th_records,Records of processing
+CNIL-0062,2025-11-13,2025,GDPR,Company,Retail,1,Amende,20000.0,th_security,Data security
+CNIL-0062,2025-11-13,2025,GDPR,Company,Retail,1,Amende,20000.0,th_video,Video surveillance
+CNIL-0062,2025-11-13,2025,GDPR,Company,Retail,1,Amende,20000.0,th_retention,Retention period
+CNIL-0062,2025-11-13,2025,GDPR,Company,Retail,1,Amende,20000.0,th_minimisation,Data minimisation
+CNIL-0062,2025-11-13,2025,GDPR,Company,Retail,1,Amende,20000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0062,2025-11-13,2025,GDPR,Company,Retail,1,Amende,20000.0,th_dpia,Impact assessment (DPIA)
+CNIL-0062,2025-11-13,2025,GDPR,Company,Retail,1,Amende,20000.0,th_processor,Processors
+CNIL-0062,2025-11-13,2025,GDPR,Company,Retail,1,Amende,20000.0,th_records,Records of processing
+CNIL-0063,2025-11-13,2025,GDPR,Company,Tech & online services,1,Amende,5000.0,th_cookies,Cookies
+CNIL-0063,2025-11-13,2025,GDPR,Company,Tech & online services,1,Amende,5000.0,th_information,Information / transparency
+CNIL-0063,2025-11-13,2025,GDPR,Company,Tech & online services,1,Amende,5000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0059,2025-11-05,2025,GDPR,Legal profession,Legal profession,1,Amende,5000.0,th_data_subject_rights,Data subject rights
+CNIL-0059,2025-11-05,2025,GDPR,Legal profession,Legal profession,1,Amende,5000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0057,2025-11-04,2025,GDPR,Public sector,Public sector,1,Amende,4000.0,th_cookies,Cookies
+CNIL-0057,2025-11-04,2025,GDPR,Public sector,Public sector,1,Amende,4000.0,th_information,Information / transparency
+CNIL-0058,2025-11-04,2025,GDPR,Company,Other services,1,Amende,4000.0,th_cookies,Cookies
+CNIL-0058,2025-11-04,2025,GDPR,Company,Other services,1,Amende,4000.0,th_information,Information / transparency
+CNIL-0058,2025-11-04,2025,GDPR,Company,Other services,1,Amende,4000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0052,2025-10-16,2025,GDPR,Company,Retail,1,Amende,20000.0,th_video,Video surveillance
+CNIL-0052,2025-10-16,2025,GDPR,Company,Retail,1,Amende,20000.0,th_minimisation,Data minimisation
+CNIL-0052,2025-10-16,2025,GDPR,Company,Retail,1,Amende,20000.0,th_information,Information / transparency
+CNIL-0052,2025-10-16,2025,GDPR,Company,Retail,1,Amende,20000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0053,2025-10-16,2025,GDPR,Company,Retail,1,Amende,3000.0,th_cookies,Cookies
+CNIL-0053,2025-10-16,2025,GDPR,Company,Retail,1,Amende,3000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0054,2025-10-16,2025,GDPR,Company,Media & publishing,1,Amende,4000.0,th_cookies,Cookies
+CNIL-0054,2025-10-16,2025,GDPR,Company,Media & publishing,1,Amende,4000.0,th_information,Information / transparency
+CNIL-0054,2025-10-16,2025,GDPR,Company,Media & publishing,1,Amende,4000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0055,2025-10-16,2025,GDPR,Company,Other services,0,Amende,250000.0,th_security,Data security
+CNIL-0055,2025-10-16,2025,GDPR,Company,Other services,0,Amende,250000.0,th_retention,Retention period
+CNIL-0055,2025-10-16,2025,GDPR,Company,Other services,0,Amende,250000.0,th_minimisation,Data minimisation
+CNIL-0056,2025-10-16,2025,GDPR,Company,Other services,1,Amende,20000.0,th_cookies,Cookies
+CNIL-0056,2025-10-16,2025,GDPR,Company,Other services,1,Amende,20000.0,th_security,Data security
+CNIL-0056,2025-10-16,2025,GDPR,Company,Other services,1,Amende,20000.0,th_information,Information / transparency
+CNIL-0056,2025-10-16,2025,GDPR,Company,Other services,1,Amende,20000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0051,2025-10-09,2025,GDPR,Company,Retail,1,Amende,4000.0,th_cookies,Cookies
+CNIL-0051,2025-10-09,2025,GDPR,Company,Retail,1,Amende,4000.0,th_information,Information / transparency
+CNIL-0051,2025-10-09,2025,GDPR,Company,Retail,1,Amende,4000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0050,2025-10-02,2025,GDPR,Public sector,Public sector,1,Amende,15000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0049,2025-09-18,2025,GDPR,Company,Retail,0,Amende,100000.0,th_breach_notification,Breach notification
+CNIL-0049,2025-09-18,2025,GDPR,Company,Retail,0,Amende,100000.0,th_video,Video surveillance
+CNIL-0049,2025-09-18,2025,GDPR,Company,Retail,0,Amende,100000.0,th_minimisation,Data minimisation
+CNIL-0049,2025-09-18,2025,GDPR,Company,Retail,0,Amende,100000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0049,2025-09-18,2025,GDPR,Company,Retail,0,Amende,100000.0,th_dpo,Data protection officer
+CNIL-0044,2025-09-11,2025,GDPR,Company,"Banking, insurance & payment",1,Amende,10000.0,th_data_subject_rights,Data subject rights
+CNIL-0044,2025-09-11,2025,GDPR,Company,"Banking, insurance & payment",1,Amende,10000.0,th_information,Information / transparency
+CNIL-0045,2025-09-11,2025,GDPR,Company,Retail,1,Amende,5000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0046,2025-09-11,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,7000.0,th_security,Data security
+CNIL-0046,2025-09-11,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,7000.0,th_video,Video surveillance
+CNIL-0046,2025-09-11,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,7000.0,th_retention,Retention period
+CNIL-0046,2025-09-11,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,7000.0,th_minimisation,Data minimisation
+CNIL-0047,2025-09-11,2025,GDPR,Public sector,Public sector,1,Amende,10000.0,th_security,Data security
+CNIL-0047,2025-09-11,2025,GDPR,Public sector,Public sector,1,Amende,10000.0,th_retention,Retention period
+CNIL-0047,2025-09-11,2025,GDPR,Public sector,Public sector,1,Amende,10000.0,th_sensitive_data,Sensitive data
+CNIL-0047,2025-09-11,2025,GDPR,Public sector,Public sector,1,Amende,10000.0,th_records,Records of processing
+CNIL-0048,2025-09-11,2025,GDPR,Health practitioner,Health practitioner,1,Amende,3000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0041,2025-09-04,2025,GDPR,Company,Tech & online services,1,Amende,7000.0,th_security,Data security
+CNIL-0041,2025-09-04,2025,GDPR,Company,Tech & online services,1,Amende,7000.0,th_breach_notification,Breach notification
+CNIL-0041,2025-09-04,2025,GDPR,Company,Tech & online services,1,Amende,7000.0,th_processor,Processors
+CNIL-0041,2025-09-04,2025,GDPR,Company,Tech & online services,1,Amende,7000.0,th_records,Records of processing
+CNIL-0042,2025-09-04,2025,GDPR,Company,Marketing & data brokers,1,Amende,17000.0,th_prospecting,Direct marketing
+CNIL-0042,2025-09-04,2025,GDPR,Company,Marketing & data brokers,1,Amende,17000.0,th_retention,Retention period
+CNIL-0042,2025-09-04,2025,GDPR,Company,Marketing & data brokers,1,Amende,17000.0,th_information,Information / transparency
+CNIL-0042,2025-09-04,2025,GDPR,Company,Marketing & data brokers,1,Amende,17000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0042,2025-09-04,2025,GDPR,Company,Marketing & data brokers,1,Amende,17000.0,th_records,Records of processing
+CNIL-0043,2025-09-04,2025,GDPR,Company,Retail,0,Amende,75000.0,th_video,Video surveillance
+CNIL-0043,2025-09-04,2025,GDPR,Company,Retail,0,Amende,75000.0,th_minimisation,Data minimisation
+CNIL-0043,2025-09-04,2025,GDPR,Company,Retail,0,Amende,75000.0,th_information,Information / transparency
+CNIL-0043,2025-09-04,2025,GDPR,Company,Retail,0,Amende,75000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0043,2025-09-04,2025,GDPR,Company,Retail,0,Amende,75000.0,th_dpia,Impact assessment (DPIA)
+CNIL-0040,2025-09-03,2025,GDPR,Company,Real estate & construction,1,Amende,20000.0,th_data_subject_rights,Data subject rights
+CNIL-0038,2025-09-01,2025,GDPR,Company,Tech & online services,0,Amende,325000000.0,th_cookies,Cookies
+CNIL-0038,2025-09-01,2025,GDPR,Company,Tech & online services,0,Amende,325000000.0,th_prospecting,Direct marketing
+CNIL-0038,2025-09-01,2025,GDPR,Company,Tech & online services,0,Amende,325000000.0,th_information,Information / transparency
+CNIL-0038,2025-09-01,2025,GDPR,Company,Tech & online services,0,Amende,325000000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0039,2025-09-01,2025,GDPR,Company,Retail,0,Amende,150000000.0,th_cookies,Cookies
+CNIL-0039,2025-09-01,2025,GDPR,Company,Retail,0,Amende,150000000.0,th_information,Information / transparency
+CNIL-0039,2025-09-01,2025,GDPR,Company,Retail,0,Amende,150000000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0037,2025-08-25,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,10000.0,th_data_subject_rights,Data subject rights
+CNIL-0037,2025-08-25,2025,GDPR,Political & non-profit,Political & non-profit,1,Amende,10000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0036,2025-07-17,2025,GDPR,Legal profession,Legal profession,1,Amende,3000.0,th_data_subject_rights,Data subject rights
+CNIL-0036,2025-07-17,2025,GDPR,Legal profession,Legal profession,1,Amende,3000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0034,2025-07-03,2025,GDPR,Company,Retail,0,Amende,600000.0,th_cookies,Cookies
+CNIL-0034,2025-07-03,2025,GDPR,Company,Retail,0,Amende,600000.0,th_prospecting,Direct marketing
+CNIL-0034,2025-07-03,2025,GDPR,Company,Retail,0,Amende,600000.0,th_retention,Retention period
+CNIL-0034,2025-07-03,2025,GDPR,Company,Retail,0,Amende,600000.0,th_information,Information / transparency
+CNIL-0034,2025-07-03,2025,GDPR,Company,Retail,0,Amende,600000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0035,2025-07-03,2025,GDPR,Health practitioner,Health practitioner,1,Amende,3000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0033,2025-06-18,2025,GDPR,Company,Retail,1,Amende,3000.0,th_cookies,Cookies
+CNIL-0033,2025-06-18,2025,GDPR,Company,Retail,1,Amende,3000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0030,2025-06-05,2025,GDPR,Company,Health,1,Amende,5000.0,th_video,Video surveillance
+CNIL-0030,2025-06-05,2025,GDPR,Company,Health,1,Amende,5000.0,th_minimisation,Data minimisation
+CNIL-0031,2025-06-05,2025,GDPR,Company,Health,1,Amende,5000.0,th_video,Video surveillance
+CNIL-0031,2025-06-05,2025,GDPR,Company,Health,1,Amende,5000.0,th_minimisation,Data minimisation
+CNIL-0031,2025-06-05,2025,GDPR,Company,Health,1,Amende,5000.0,th_information,Information / transparency
+CNIL-0031,2025-06-05,2025,GDPR,Company,Health,1,Amende,5000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0031,2025-06-05,2025,GDPR,Company,Health,1,Amende,5000.0,th_dpia,Impact assessment (DPIA)
+CNIL-0032,2025-06-05,2025,GDPR,Company,Media & publishing,1,Amende,10000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0027,2025-05-15,2025,GDPR,Company,Other services,1,Liquidation d'astreinte,4000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0028,2025-05-15,2025,GDPR,Company,Marketing & data brokers,0,Amende,900000.0,th_prospecting,Direct marketing
+CNIL-0028,2025-05-15,2025,GDPR,Company,Marketing & data brokers,0,Amende,900000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0029,2025-05-15,2025,GDPR,Company,Marketing & data brokers,0,Amende,80000.0,th_prospecting,Direct marketing
+CNIL-0029,2025-05-15,2025,GDPR,Company,Marketing & data brokers,0,Amende,80000.0,th_retention,Retention period
+CNIL-0029,2025-05-15,2025,GDPR,Company,Marketing & data brokers,0,Amende,80000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0026,2025-04-30,2025,GDPR,Company,Tech & online services,1,Amende,20000.0,th_security,Data security
+CNIL-0026,2025-04-30,2025,GDPR,Company,Tech & online services,1,Amende,20000.0,th_breach_notification,Breach notification
+CNIL-0026,2025-04-30,2025,GDPR,Company,Tech & online services,1,Amende,20000.0,th_retention,Retention period
+CNIL-0026,2025-04-30,2025,GDPR,Company,Tech & online services,1,Amende,20000.0,th_information,Information / transparency
+CNIL-0026,2025-04-30,2025,GDPR,Company,Tech & online services,1,Amende,20000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0026,2025-04-30,2025,GDPR,Company,Tech & online services,1,Amende,20000.0,th_processor,Processors
+CNIL-0026,2025-04-30,2025,GDPR,Company,Tech & online services,1,Amende,20000.0,th_sensitive_data,Sensitive data
+CNIL-0024,2025-04-10,2025,GDPR,Company,Retail,1,Amende,20000.0,th_security,Data security
+CNIL-0024,2025-04-10,2025,GDPR,Company,Retail,1,Amende,20000.0,th_video,Video surveillance
+CNIL-0024,2025-04-10,2025,GDPR,Company,Retail,1,Amende,20000.0,th_retention,Retention period
+CNIL-0024,2025-04-10,2025,GDPR,Company,Retail,1,Amende,20000.0,th_minimisation,Data minimisation
+CNIL-0024,2025-04-10,2025,GDPR,Company,Retail,1,Amende,20000.0,th_information,Information / transparency
+CNIL-0024,2025-04-10,2025,GDPR,Company,Retail,1,Amende,20000.0,th_records,Records of processing
+CNIL-0025,2025-04-10,2025,GDPR,Company,Retail,1,Amende,6000.0,th_video,Video surveillance
+CNIL-0025,2025-04-10,2025,GDPR,Company,Retail,1,Amende,6000.0,th_minimisation,Data minimisation
+CNIL-0025,2025-04-10,2025,GDPR,Company,Retail,1,Amende,6000.0,th_information,Information / transparency
+CNIL-0025,2025-04-10,2025,GDPR,Company,Retail,1,Amende,6000.0,th_dpia,Impact assessment (DPIA)
+CNIL-0025,2025-04-10,2025,GDPR,Company,Retail,1,Amende,6000.0,th_records,Records of processing
+CNIL-0022,2025-04-03,2025,GDPR,Company,Retail,1,Amende,5000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0023,2025-04-03,2025,GDPR,Company,Marketing & data brokers,1,Amende,10000.0,th_data_subject_rights,Data subject rights
+CNIL-0023,2025-04-03,2025,GDPR,Company,Marketing & data brokers,1,Amende,10000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0023,2025-04-03,2025,GDPR,Company,Marketing & data brokers,1,Amende,10000.0,th_information,Information / transparency
+CNIL-0021,2025-03-27,2025,GDPR,Company,Other services,1,Amende,6000.0,th_video,Video surveillance
+CNIL-0021,2025-03-27,2025,GDPR,Company,Other services,1,Amende,6000.0,th_minimisation,Data minimisation
+CNIL-0021,2025-03-27,2025,GDPR,Company,Other services,1,Amende,6000.0,th_information,Information / transparency
+CNIL-0021,2025-03-27,2025,GDPR,Company,Other services,1,Amende,6000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0020,2025-01-30,2025,GDPR,Company,Marketing & data brokers,1,Liquidation d'astreinte,4000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0019,2025-01-23,2025,GDPR,Company,Transport & logistics,1,Amende,8000.0,th_retention,Retention period
+CNIL-0019,2025-01-23,2025,GDPR,Company,Transport & logistics,1,Amende,8000.0,th_minimisation,Data minimisation
+CNIL-0019,2025-01-23,2025,GDPR,Company,Transport & logistics,1,Amende,8000.0,th_information,Information / transparency
+CNIL-0019,2025-01-23,2025,GDPR,Company,Transport & logistics,1,Amende,8000.0,th_dpia,Impact assessment (DPIA)
+CNIL-0018,2025-01-16,2025,GDPR,Company,Other services,1,Amende,10000.0,th_video,Video surveillance
+CNIL-0018,2025-01-16,2025,GDPR,Company,Other services,1,Amende,10000.0,th_data_subject_rights,Data subject rights
+CNIL-0018,2025-01-16,2025,GDPR,Company,Other services,1,Amende,10000.0,th_retention,Retention period
+CNIL-0018,2025-01-16,2025,GDPR,Company,Other services,1,Amende,10000.0,th_minimisation,Data minimisation
+CNIL-0018,2025-01-16,2025,GDPR,Company,Other services,1,Amende,10000.0,th_information,Information / transparency
+CNIL-0018,2025-01-16,2025,GDPR,Company,Other services,1,Amende,10000.0,th_records,Records of processing
+CNIL-0017,2025-01-09,2025,GDPR,Company,Real estate & construction,1,Amende,15000.0,th_prospecting,Direct marketing
+CNIL-0017,2025-01-09,2025,GDPR,Company,Real estate & construction,1,Amende,15000.0,th_minimisation,Data minimisation
+CNIL-0017,2025-01-09,2025,GDPR,Company,Real estate & construction,1,Amende,15000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0184,2024-12-31,2024,GDPR,Company,Health,1,Amende,10000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0185,2024-12-31,2024,GDPR,Individual,Individual,1,Amende,5000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0186,2024-12-31,2024,GDPR,Company,Tech & online services,1,Amende,5000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0183,2024-12-26,2024,GDPR,Company,Retail,1,Amende,18000.0,th_minimisation,Data minimisation
+CNIL-0183,2024-12-26,2024,GDPR,Company,Retail,1,Amende,18000.0,th_dpia,Impact assessment (DPIA)
+CNIL-0183,2024-12-26,2024,GDPR,Company,Retail,1,Amende,18000.0,th_records,Records of processing
+CNIL-0171,2024-12-19,2024,GDPR,Public sector,Public sector,1,Rappel à l'ordre,,th_data_subject_rights,Data subject rights
+CNIL-0171,2024-12-19,2024,GDPR,Public sector,Public sector,1,Rappel à l'ordre,,th_cooperation,Cooperation with the CNIL
+CNIL-0172,2024-12-19,2024,GDPR,Company,Other services,1,Amende,20000.0,th_security,Data security
+CNIL-0172,2024-12-19,2024,GDPR,Company,Other services,1,Amende,20000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0172,2024-12-19,2024,GDPR,Company,Other services,1,Amende,20000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0173,2024-12-19,2024,GDPR,Company,Transport & logistics,1,Amende,8000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0174,2024-12-19,2024,GDPR,Health practitioner,Health practitioner,1,Amende,5000.0,th_data_subject_rights,Data subject rights
+CNIL-0174,2024-12-19,2024,GDPR,Health practitioner,Health practitioner,1,Amende,5000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0174,2024-12-19,2024,GDPR,Health practitioner,Health practitioner,1,Amende,5000.0,th_sensitive_data,Sensitive data
+CNIL-0175,2024-12-19,2024,GDPR,Company,Tech & online services,1,Amende,15000.0,th_data_subject_rights,Data subject rights
+CNIL-0176,2024-12-19,2024,GDPR,Company,Other services,1,Amende,3000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0177,2024-12-19,2024,GDPR,Company,Tech & online services,1,Amende,5000.0,th_data_subject_rights,Data subject rights
+CNIL-0177,2024-12-19,2024,GDPR,Company,Tech & online services,1,Amende,5000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0178,2024-12-19,2024,GDPR,Company,Tech & online services,1,Amende,8000.0,th_data_subject_rights,Data subject rights
+CNIL-0179,2024-12-19,2024,GDPR,Company,Real estate & construction,0,Amende,40000.0,th_security,Data security
+CNIL-0179,2024-12-19,2024,GDPR,Company,Real estate & construction,0,Amende,40000.0,th_video,Video surveillance
+CNIL-0179,2024-12-19,2024,GDPR,Company,Real estate & construction,0,Amende,40000.0,th_minimisation,Data minimisation
+CNIL-0179,2024-12-19,2024,GDPR,Company,Real estate & construction,0,Amende,40000.0,th_information,Information / transparency
+CNIL-0179,2024-12-19,2024,GDPR,Company,Real estate & construction,0,Amende,40000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0179,2024-12-19,2024,GDPR,Company,Real estate & construction,0,Amende,40000.0,th_dpia,Impact assessment (DPIA)
+CNIL-0180,2024-12-19,2024,GDPR,Company,Health,1,Amende,5000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0181,2024-12-19,2024,GDPR,Public sector,Public sector,1,Amende,20000.0,th_processor,Processors
+CNIL-0181,2024-12-19,2024,GDPR,Public sector,Public sector,1,Amende,20000.0,th_sensitive_data,Sensitive data
+CNIL-0182,2024-12-19,2024,GDPR,Health practitioner,Health practitioner,1,Liquidation d'astreinte,2000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0161,2024-12-12,2024,GDPR,Company,Media & publishing,1,Amende,6000.0,th_data_subject_rights,Data subject rights
+CNIL-0161,2024-12-12,2024,GDPR,Company,Media & publishing,1,Amende,6000.0,th_information,Information / transparency
+CNIL-0162,2024-12-12,2024,GDPR,Company,Retail,1,Amende,18000.0,th_data_subject_rights,Data subject rights
+CNIL-0163,2024-12-12,2024,GDPR,Company,Other services,1,Amende,10000.0,th_data_subject_rights,Data subject rights
+CNIL-0163,2024-12-12,2024,GDPR,Company,Other services,1,Amende,10000.0,th_information,Information / transparency
+CNIL-0164,2024-12-12,2024,GDPR,Company,Media & publishing,1,Amende,10000.0,th_cookies,Cookies
+CNIL-0164,2024-12-12,2024,GDPR,Company,Media & publishing,1,Amende,10000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0165,2024-12-12,2024,GDPR,Company,Retail,1,Amende,5000.0,th_cookies,Cookies
+CNIL-0165,2024-12-12,2024,GDPR,Company,Retail,1,Amende,5000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0166,2024-12-12,2024,GDPR,Company,Retail,1,Amende,3000.0,th_cookies,Cookies
+CNIL-0166,2024-12-12,2024,GDPR,Company,Retail,1,Amende,3000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0167,2024-12-12,2024,GDPR,Company,Retail,1,Amende,20000.0,th_cookies,Cookies
+CNIL-0167,2024-12-12,2024,GDPR,Company,Retail,1,Amende,20000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0168,2024-12-12,2024,GDPR,Company,Retail,1,Amende,10000.0,th_cookies,Cookies
+CNIL-0168,2024-12-12,2024,GDPR,Company,Retail,1,Amende,10000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0169,2024-12-12,2024,GDPR,Company,Tech & online services,1,Amende,20000.0,th_cookies,Cookies
+CNIL-0169,2024-12-12,2024,GDPR,Company,Tech & online services,1,Amende,20000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0170,2024-12-12,2024,GDPR,Company,Tech & online services,1,Amende,20000.0,th_cookies,Cookies
+CNIL-0170,2024-12-12,2024,GDPR,Company,Tech & online services,1,Amende,20000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0156,2024-12-05,2024,GDPR,Company,Other services,1,Amende,20000.0,th_minimisation,Data minimisation
+CNIL-0156,2024-12-05,2024,GDPR,Company,Other services,1,Amende,20000.0,th_information,Information / transparency
+CNIL-0156,2024-12-05,2024,GDPR,Company,Other services,1,Amende,20000.0,th_records,Records of processing
+CNIL-0157,2024-12-05,2024,GDPR,Company,Marketing & data brokers,1,Amende,20000.0,th_prospecting,Direct marketing
+CNIL-0157,2024-12-05,2024,GDPR,Company,Marketing & data brokers,1,Amende,20000.0,th_retention,Retention period
+CNIL-0157,2024-12-05,2024,GDPR,Company,Marketing & data brokers,1,Amende,20000.0,th_information,Information / transparency
+CNIL-0158,2024-12-05,2024,GDPR,Company,Retail,1,Amende,3000.0,th_video,Video surveillance
+CNIL-0158,2024-12-05,2024,GDPR,Company,Retail,1,Amende,3000.0,th_minimisation,Data minimisation
+CNIL-0158,2024-12-05,2024,GDPR,Company,Retail,1,Amende,3000.0,th_information,Information / transparency
+CNIL-0158,2024-12-05,2024,GDPR,Company,Retail,1,Amende,3000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0159,2024-12-05,2024,GDPR,Company,Health,1,Amende,15000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0160,2024-12-05,2024,GDPR,Company,Tech & online services,0,Amende,240000.0,th_data_subject_rights,Data subject rights
+CNIL-0160,2024-12-05,2024,GDPR,Company,Tech & online services,0,Amende,240000.0,th_retention,Retention period
+CNIL-0160,2024-12-05,2024,GDPR,Company,Tech & online services,0,Amende,240000.0,th_information,Information / transparency
+CNIL-0160,2024-12-05,2024,GDPR,Company,Tech & online services,0,Amende,240000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0154,2024-11-26,2024,GDPR,Company,Tech & online services,1,Amende,15000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0155,2024-11-26,2024,GDPR,Political & non-profit,Political & non-profit,1,Amende,10000.0,th_data_subject_rights,Data subject rights
+CNIL-0155,2024-11-26,2024,GDPR,Political & non-profit,Political & non-profit,1,Amende,10000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0153,2024-11-14,2024,GDPR,Company,Telecoms,0,Amende,50000000.0,th_cookies,Cookies
+CNIL-0153,2024-11-14,2024,GDPR,Company,Telecoms,0,Amende,50000000.0,th_prospecting,Direct marketing
+CNIL-0153,2024-11-14,2024,GDPR,Company,Telecoms,0,Amende,50000000.0,th_information,Information / transparency
+CNIL-0152,2024-10-23,2024,GDPR,Political & non-profit,Political & non-profit,1,Liquidation d'astreinte,4000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0148,2024-10-17,2024,GDPR,Public sector,Public sector,0,Rappel à l'ordre,,th_data_subject_rights,Data subject rights
+CNIL-0148,2024-10-17,2024,GDPR,Public sector,Public sector,0,Rappel à l'ordre,,th_information,Information / transparency
+CNIL-0149,2024-10-17,2024,GDPR,Public sector,Public sector,0,Rappel à l'ordre,,th_data_subject_rights,Data subject rights
+CNIL-0149,2024-10-17,2024,GDPR,Public sector,Public sector,0,Rappel à l'ordre,,th_information,Information / transparency
+CNIL-0150,2024-10-17,2024,GDPR,Company,Other services,1,Amende,20000.0,th_security,Data security
+CNIL-0150,2024-10-17,2024,GDPR,Company,Other services,1,Amende,20000.0,th_video,Video surveillance
+CNIL-0150,2024-10-17,2024,GDPR,Company,Other services,1,Amende,20000.0,th_data_subject_rights,Data subject rights
+CNIL-0150,2024-10-17,2024,GDPR,Company,Other services,1,Amende,20000.0,th_information,Information / transparency
+CNIL-0150,2024-10-17,2024,GDPR,Company,Other services,1,Amende,20000.0,th_records,Records of processing
+CNIL-0151,2024-10-17,2024,GDPR,Health practitioner,Health practitioner,1,Amende,3000.0,th_data_subject_rights,Data subject rights
+CNIL-0151,2024-10-17,2024,GDPR,Health practitioner,Health practitioner,1,Amende,3000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0151,2024-10-17,2024,GDPR,Health practitioner,Health practitioner,1,Amende,3000.0,th_sensitive_data,Sensitive data
+CNIL-0147,2024-10-11,2024,GDPR,Health practitioner,Health practitioner,1,Liquidation d'astreinte,4000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0146,2024-10-10,2024,GDPR,Company,"Banking, insurance & payment",0,Amende,750000.0,th_security,Data security
+CNIL-0146,2024-10-10,2024,GDPR,Company,"Banking, insurance & payment",0,Amende,750000.0,th_retention,Retention period
+CNIL-0145,2024-09-30,2024,GDPR,Political & non-profit,Political & non-profit,1,Amende,3000.0,th_data_subject_rights,Data subject rights
+CNIL-0145,2024-09-30,2024,GDPR,Political & non-profit,Political & non-profit,1,Amende,3000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0140,2024-09-26,2024,GDPR,Company,Tech & online services,1,Amende,15000.0,th_data_subject_rights,Data subject rights
+CNIL-0140,2024-09-26,2024,GDPR,Company,Tech & online services,1,Amende,15000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0141,2024-09-26,2024,GDPR,Company,Health,1,Amende,15000.0,th_cookies,Cookies
+CNIL-0141,2024-09-26,2024,GDPR,Company,Health,1,Amende,15000.0,th_security,Data security
+CNIL-0141,2024-09-26,2024,GDPR,Company,Health,1,Amende,15000.0,th_data_subject_rights,Data subject rights
+CNIL-0141,2024-09-26,2024,GDPR,Company,Health,1,Amende,15000.0,th_information,Information / transparency
+CNIL-0141,2024-09-26,2024,GDPR,Company,Health,1,Amende,15000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0141,2024-09-26,2024,GDPR,Company,Health,1,Amende,15000.0,th_processor,Processors
+CNIL-0142,2024-09-26,2024,GDPR,Company,Other services,0,Amende,250000.0,th_prospecting,Direct marketing
+CNIL-0142,2024-09-26,2024,GDPR,Company,Other services,0,Amende,250000.0,th_retention,Retention period
+CNIL-0142,2024-09-26,2024,GDPR,Company,Other services,0,Amende,250000.0,th_minimisation,Data minimisation
+CNIL-0142,2024-09-26,2024,GDPR,Company,Other services,0,Amende,250000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0142,2024-09-26,2024,GDPR,Company,Other services,0,Amende,250000.0,th_sensitive_data,Sensitive data
+CNIL-0143,2024-09-26,2024,GDPR,Company,Tech & online services,0,Amende,150000.0,th_prospecting,Direct marketing
+CNIL-0143,2024-09-26,2024,GDPR,Company,Tech & online services,0,Amende,150000.0,th_retention,Retention period
+CNIL-0143,2024-09-26,2024,GDPR,Company,Tech & online services,0,Amende,150000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0143,2024-09-26,2024,GDPR,Company,Tech & online services,0,Amende,150000.0,th_sensitive_data,Sensitive data
+CNIL-0144,2024-09-26,2024,GDPR,Company,Marketing & data brokers,1,Liquidation d'astreinte,3000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0139,2024-09-19,2024,GDPR,Company,Retail,1,Amende,20000.0,th_security,Data security
+CNIL-0139,2024-09-19,2024,GDPR,Company,Retail,1,Amende,20000.0,th_breach_notification,Breach notification
+CNIL-0139,2024-09-19,2024,GDPR,Company,Retail,1,Amende,20000.0,th_data_subject_rights,Data subject rights
+CNIL-0139,2024-09-19,2024,GDPR,Company,Retail,1,Amende,20000.0,th_retention,Retention period
+CNIL-0139,2024-09-19,2024,GDPR,Company,Retail,1,Amende,20000.0,th_information,Information / transparency
+CNIL-0138,2024-09-13,2024,GDPR,Public sector,Public sector,1,Amende,20000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0138,2024-09-13,2024,GDPR,Public sector,Public sector,1,Amende,20000.0,th_retention,Retention period
+CNIL-0138,2024-09-13,2024,GDPR,Public sector,Public sector,1,Amende,20000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0138,2024-09-13,2024,GDPR,Public sector,Public sector,1,Amende,20000.0,th_dpo,Data protection officer
+CNIL-0138,2024-09-13,2024,GDPR,Public sector,Public sector,1,Amende,20000.0,th_records,Records of processing
+CNIL-0137,2024-09-12,2024,GDPR,Company,Retail,1,Amende,12000.0,th_video,Video surveillance
+CNIL-0137,2024-09-12,2024,GDPR,Company,Retail,1,Amende,12000.0,th_data_subject_rights,Data subject rights
+CNIL-0137,2024-09-12,2024,GDPR,Company,Retail,1,Amende,12000.0,th_information,Information / transparency
+CNIL-0134,2024-09-05,2024,GDPR,Company,Retail,1,Amende,15000.0,th_video,Video surveillance
+CNIL-0134,2024-09-05,2024,GDPR,Company,Retail,1,Amende,15000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0134,2024-09-05,2024,GDPR,Company,Retail,1,Amende,15000.0,th_minimisation,Data minimisation
+CNIL-0134,2024-09-05,2024,GDPR,Company,Retail,1,Amende,15000.0,th_information,Information / transparency
+CNIL-0134,2024-09-05,2024,GDPR,Company,Retail,1,Amende,15000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0135,2024-09-05,2024,GDPR,Company,Other services,1,Amende,10000.0,th_data_subject_rights,Data subject rights
+CNIL-0135,2024-09-05,2024,GDPR,Company,Other services,1,Amende,10000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0136,2024-09-05,2024,GDPR,Company,Tech & online services,0,Amende,800000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0136,2024-09-05,2024,GDPR,Company,Tech & online services,0,Amende,800000.0,th_sensitive_data,Sensitive data
+CNIL-0133,2024-08-29,2024,GDPR,Company,Tech & online services,0,Amende,300000.0,th_information,Information / transparency
+CNIL-0133,2024-08-29,2024,GDPR,Company,Tech & online services,0,Amende,300000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0133,2024-08-29,2024,GDPR,Company,Tech & online services,0,Amende,300000.0,th_dpia,Impact assessment (DPIA)
+CNIL-0131,2024-08-28,2024,GDPR,Company,Health,0,Amende,800000.0,th_sensitive_data,Sensitive data
+CNIL-0132,2024-08-28,2024,GDPR,Company,Health,0,Amende,200000.0,th_sensitive_data,Sensitive data
+CNIL-0130,2024-08-20,2024,GDPR,Company,Tech & online services,1,Amende,8000.0,th_data_subject_rights,Data subject rights
+CNIL-0130,2024-08-20,2024,GDPR,Company,Tech & online services,1,Amende,8000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0129,2024-08-08,2024,GDPR,Company,Marketing & data brokers,1,Amende,20000.0,th_prospecting,Direct marketing
+CNIL-0129,2024-08-08,2024,GDPR,Company,Marketing & data brokers,1,Amende,20000.0,th_minimisation,Data minimisation
+CNIL-0129,2024-08-08,2024,GDPR,Company,Marketing & data brokers,1,Amende,20000.0,th_information,Information / transparency
+CNIL-0129,2024-08-08,2024,GDPR,Company,Marketing & data brokers,1,Amende,20000.0,th_records,Records of processing
+CNIL-0128,2024-07-25,2024,GDPR,Company,Other services,1,Amende,20000.0,th_security,Data security
+CNIL-0128,2024-07-25,2024,GDPR,Company,Other services,1,Amende,20000.0,th_retention,Retention period
+CNIL-0128,2024-07-25,2024,GDPR,Company,Other services,1,Amende,20000.0,th_minimisation,Data minimisation
+CNIL-0127,2024-07-22,2024,GDPR,Public sector,Public sector,0,Liquidation d'astreinte,6900.0,th_cooperation,Cooperation with the CNIL
+CNIL-0126,2024-07-09,2024,GDPR,Public sector,Public sector,0,Rappel à l'ordre,,th_retention,Retention period
+CNIL-0126,2024-07-09,2024,GDPR,Public sector,Public sector,0,Rappel à l'ordre,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0125,2024-06-27,2024,GDPR,Company,Media & publishing,1,Amende,12000.0,th_cookies,Cookies
+CNIL-0125,2024-06-27,2024,GDPR,Company,Media & publishing,1,Amende,12000.0,th_information,Information / transparency
+CNIL-0125,2024-06-27,2024,GDPR,Company,Media & publishing,1,Amende,12000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0122,2024-06-10,2024,GDPR,Company,Retail,1,Amende,5000.0,th_video,Video surveillance
+CNIL-0122,2024-06-10,2024,GDPR,Company,Retail,1,Amende,5000.0,th_minimisation,Data minimisation
+CNIL-0122,2024-06-10,2024,GDPR,Company,Retail,1,Amende,5000.0,th_information,Information / transparency
+CNIL-0122,2024-06-10,2024,GDPR,Company,Retail,1,Amende,5000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0123,2024-06-10,2024,GDPR,Company,Media & publishing,1,Amende,3000.0,th_cookies,Cookies
+CNIL-0123,2024-06-10,2024,GDPR,Company,Media & publishing,1,Amende,3000.0,th_information,Information / transparency
+CNIL-0123,2024-06-10,2024,GDPR,Company,Media & publishing,1,Amende,3000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0124,2024-06-10,2024,GDPR,Health practitioner,Health practitioner,1,Amende,4000.0,th_data_subject_rights,Data subject rights
+CNIL-0124,2024-06-10,2024,GDPR,Health practitioner,Health practitioner,1,Amende,4000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0124,2024-06-10,2024,GDPR,Health practitioner,Health practitioner,1,Amende,4000.0,th_sensitive_data,Sensitive data
+CNIL-0118,2024-05-23,2024,GDPR,Public sector,Public sector,1,Amende,6000.0,th_minimisation,Data minimisation
+CNIL-0118,2024-05-23,2024,GDPR,Public sector,Public sector,1,Amende,6000.0,th_information,Information / transparency
+CNIL-0119,2024-05-23,2024,GDPR,Company,Retail,1,Liquidation d'astreinte,4000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0120,2024-05-23,2024,GDPR,Company,Tech & online services,1,Amende,15000.0,th_security,Data security
+CNIL-0120,2024-05-23,2024,GDPR,Company,Tech & online services,1,Amende,15000.0,th_minimisation,Data minimisation
+CNIL-0120,2024-05-23,2024,GDPR,Company,Tech & online services,1,Amende,15000.0,th_information,Information / transparency
+CNIL-0121,2024-05-23,2024,GDPR,Company,Tech & online services,1,Amende,10000.0,th_security,Data security
+CNIL-0121,2024-05-23,2024,GDPR,Company,Tech & online services,1,Amende,10000.0,th_minimisation,Data minimisation
+CNIL-0121,2024-05-23,2024,GDPR,Company,Tech & online services,1,Amende,10000.0,th_information,Information / transparency
+CNIL-0115,2024-04-25,2024,GDPR,Company,Retail,1,Amende,15000.0,th_cookies,Cookies
+CNIL-0115,2024-04-25,2024,GDPR,Company,Retail,1,Amende,15000.0,th_information,Information / transparency
+CNIL-0115,2024-04-25,2024,GDPR,Company,Retail,1,Amende,15000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0116,2024-04-25,2024,GDPR,Political & non-profit,Political & non-profit,1,Amende,16000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0117,2024-04-25,2024,GDPR,Company,Media & publishing,1,Liquidation d'astreinte,3000.0,th_data_subject_rights,Data subject rights
+CNIL-0117,2024-04-25,2024,GDPR,Company,Media & publishing,1,Liquidation d'astreinte,3000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0113,2024-04-04,2024,GDPR,Company,Telecoms,0,Amende,525000.0,th_prospecting,Direct marketing
+CNIL-0113,2024-04-04,2024,GDPR,Company,Telecoms,0,Amende,525000.0,th_information,Information / transparency
+CNIL-0113,2024-04-04,2024,GDPR,Company,Telecoms,0,Amende,525000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0114,2024-04-04,2024,GDPR,Company,Marketing & data brokers,0,Liquidation d'astreinte,25000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0111,2024-02-29,2024,GDPR,Company,Other services,1,Amende,10000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0112,2024-02-29,2024,GDPR,Health practitioner,Health practitioner,1,Amende,4000.0,th_data_subject_rights,Data subject rights
+CNIL-0112,2024-02-29,2024,GDPR,Health practitioner,Health practitioner,1,Amende,4000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0112,2024-02-29,2024,GDPR,Health practitioner,Health practitioner,1,Amende,4000.0,th_sensitive_data,Sensitive data
+CNIL-0105,2024-01-31,2024,GDPR,Company,Tech & online services,0,Amende,100000.0,th_security,Data security
+CNIL-0105,2024-01-31,2024,GDPR,Company,Tech & online services,0,Amende,100000.0,th_retention,Retention period
+CNIL-0105,2024-01-31,2024,GDPR,Company,Tech & online services,0,Amende,100000.0,th_information,Information / transparency
+CNIL-0105,2024-01-31,2024,GDPR,Company,Tech & online services,0,Amende,100000.0,th_processor,Processors
+CNIL-0106,2024-01-31,2024,GDPR,Individual,Individual,1,Amende,500.0,th_cooperation,Cooperation with the CNIL
+CNIL-0107,2024-01-31,2024,GDPR,Health practitioner,Health practitioner,1,Amende,5000.0,th_security,Data security
+CNIL-0107,2024-01-31,2024,GDPR,Health practitioner,Health practitioner,1,Amende,5000.0,th_data_subject_rights,Data subject rights
+CNIL-0107,2024-01-31,2024,GDPR,Health practitioner,Health practitioner,1,Amende,5000.0,th_sensitive_data,Sensitive data
+CNIL-0108,2024-01-31,2024,GDPR,Company,Tech & online services,1,Amende,20000.0,th_security,Data security
+CNIL-0109,2024-01-31,2024,GDPR,Company,Other services,0,Amende,310000.0,th_prospecting,Direct marketing
+CNIL-0109,2024-01-31,2024,GDPR,Company,Other services,0,Amende,310000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0110,2024-01-31,2024,GDPR,Company,Other services,1,Amende,10000.0,th_security,Data security
+CNIL-0104,2024-01-25,2024,GDPR,Political & non-profit,Political & non-profit,1,Amende,20000.0,th_prospecting,Direct marketing
+CNIL-0104,2024-01-25,2024,GDPR,Political & non-profit,Political & non-profit,1,Amende,20000.0,th_information,Information / transparency
+CNIL-0103,2024-01-24,2024,GDPR,Company,Health,1,Amende,20000.0,th_security,Data security
+CNIL-0103,2024-01-24,2024,GDPR,Company,Health,1,Amende,20000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0103,2024-01-24,2024,GDPR,Company,Health,1,Amende,20000.0,th_processor,Processors
+CNIL-0103,2024-01-24,2024,GDPR,Company,Health,1,Amende,20000.0,th_sensitive_data,Sensitive data
+CNIL-0103,2024-01-24,2024,GDPR,Company,Health,1,Amende,20000.0,th_records,Records of processing
+CNIL-0102,2024-01-22,2024,GDPR,Legal profession,Legal profession,1,Amende,500.0,th_cooperation,Cooperation with the CNIL
+CNIL-0101,2024-01-15,2024,GDPR,Legal profession,Legal profession,1,Amende,5000.0,th_data_subject_rights,Data subject rights
+CNIL-0101,2024-01-15,2024,GDPR,Legal profession,Legal profession,1,Amende,5000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0100,2024-01-09,2024,GDPR,Company,Tech & online services,1,Amende,1500.0,th_data_subject_rights,Data subject rights
+CNIL-0100,2024-01-09,2024,GDPR,Company,Tech & online services,1,Amende,1500.0,th_cooperation,Cooperation with the CNIL
+CNIL-0225,2023-12-29,2023,GDPR,Company,Tech & online services,0,Amende,100000.0,th_security,Data security
+CNIL-0225,2023-12-29,2023,GDPR,Company,Tech & online services,0,Amende,100000.0,th_processor,Processors
+CNIL-0226,2023-12-29,2023,GDPR,Company,"Banking, insurance & payment",0,Amende,105000.0,th_cookies,Cookies
+CNIL-0226,2023-12-29,2023,GDPR,Company,"Banking, insurance & payment",0,Amende,105000.0,th_security,Data security
+CNIL-0226,2023-12-29,2023,GDPR,Company,"Banking, insurance & payment",0,Amende,105000.0,th_retention,Retention period
+CNIL-0226,2023-12-29,2023,GDPR,Company,"Banking, insurance & payment",0,Amende,105000.0,th_information,Information / transparency
+CNIL-0226,2023-12-29,2023,GDPR,Company,"Banking, insurance & payment",0,Amende,105000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0227,2023-12-29,2023,GDPR,Company,Telecoms,0,Amende,10000000.0,th_cookies,Cookies
+CNIL-0227,2023-12-29,2023,GDPR,Company,Telecoms,0,Amende,10000000.0,th_information,Information / transparency
+CNIL-0227,2023-12-29,2023,GDPR,Company,Telecoms,0,Amende,10000000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0228,2023-12-29,2023,GDPR,Company,Marketing & data brokers,0,Amende,75000.0,th_prospecting,Direct marketing
+CNIL-0228,2023-12-29,2023,GDPR,Company,Marketing & data brokers,0,Amende,75000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0228,2023-12-29,2023,GDPR,Company,Marketing & data brokers,0,Amende,75000.0,th_records,Records of processing
+CNIL-0221,2023-12-27,2023,GDPR,Political & non-profit,Political & non-profit,1,Amende,5000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0222,2023-12-27,2023,GDPR,Health practitioner,Health practitioner,1,Amende,1000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0223,2023-12-27,2023,GDPR,Political & non-profit,Political & non-profit,1,Amende,10000.0,th_dpo,Data protection officer
+CNIL-0224,2023-12-27,2023,GDPR,Company,Transport & logistics,0,Amende,32000000.0,th_security,Data security
+CNIL-0224,2023-12-27,2023,GDPR,Company,Transport & logistics,0,Amende,32000000.0,th_minimisation,Data minimisation
+CNIL-0224,2023-12-27,2023,GDPR,Company,Transport & logistics,0,Amende,32000000.0,th_information,Information / transparency
+CNIL-0224,2023-12-27,2023,GDPR,Company,Transport & logistics,0,Amende,32000000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0220,2023-12-12,2023,GDPR,Public sector,Public sector,0,Amende,5000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0220,2023-12-12,2023,GDPR,Public sector,Public sector,0,Amende,5000.0,th_dpo,Data protection officer
+CNIL-0217,2023-12-11,2023,GDPR,Political & non-profit,Political & non-profit,1,Amende,3000.0,th_data_subject_rights,Data subject rights
+CNIL-0218,2023-12-11,2023,GDPR,Public sector,Public sector,0,Rappel à l'ordre,,th_security,Data security
+CNIL-0218,2023-12-11,2023,GDPR,Public sector,Public sector,0,Rappel à l'ordre,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0219,2023-12-11,2023,GDPR,Public sector,Public sector,0,Rappel à l'ordre,,th_security,Data security
+CNIL-0219,2023-12-11,2023,GDPR,Public sector,Public sector,0,Rappel à l'ordre,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0216,2023-11-22,2023,GDPR,Health practitioner,Health practitioner,1,Amende,5000.0,th_data_subject_rights,Data subject rights
+CNIL-0216,2023-11-22,2023,GDPR,Health practitioner,Health practitioner,1,Amende,5000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0216,2023-11-22,2023,GDPR,Health practitioner,Health practitioner,1,Amende,5000.0,th_sensitive_data,Sensitive data
+CNIL-0215,2023-11-16,2023,GDPR,Company,Other services,1,Amende,8000.0,th_security,Data security
+CNIL-0215,2023-11-16,2023,GDPR,Company,Other services,1,Amende,8000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0214,2023-11-15,2023,GDPR,Public sector,Public sector,1,Amende,6000.0,th_security,Data security
+CNIL-0214,2023-11-15,2023,GDPR,Public sector,Public sector,1,Amende,6000.0,th_retention,Retention period
+CNIL-0214,2023-11-15,2023,GDPR,Public sector,Public sector,1,Amende,6000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0212,2023-11-09,2023,GDPR,Public sector,Public sector,0,Rappel à l'ordre,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0213,2023-11-09,2023,GDPR,Public sector,Public sector,0,Rappel à l'ordre,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0211,2023-11-08,2023,GDPR,Company,Tech & online services,1,Amende,20000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0210,2023-10-26,2023,GDPR,Company,Other services,1,Amende,2000.0,th_security,Data security
+CNIL-0210,2023-10-26,2023,GDPR,Company,Other services,1,Amende,2000.0,th_minimisation,Data minimisation
+CNIL-0210,2023-10-26,2023,GDPR,Company,Other services,1,Amende,2000.0,th_information,Information / transparency
+CNIL-0210,2023-10-26,2023,GDPR,Company,Other services,1,Amende,2000.0,th_records,Records of processing
+CNIL-0208,2023-10-23,2023,GDPR,Company,Media & publishing,1,Amende,5000.0,th_data_subject_rights,Data subject rights
+CNIL-0208,2023-10-23,2023,GDPR,Company,Media & publishing,1,Amende,5000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0209,2023-10-23,2023,GDPR,Company,Tech & online services,1,Amende,2000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0207,2023-10-12,2023,GDPR,Company,Media & publishing,0,Amende,600000.0,th_breach_notification,Breach notification
+CNIL-0207,2023-10-12,2023,GDPR,Company,Media & publishing,0,Amende,600000.0,th_prospecting,Direct marketing
+CNIL-0207,2023-10-12,2023,GDPR,Company,Media & publishing,0,Amende,600000.0,th_data_subject_rights,Data subject rights
+CNIL-0207,2023-10-12,2023,GDPR,Company,Media & publishing,0,Amende,600000.0,th_information,Information / transparency
+CNIL-0207,2023-10-12,2023,GDPR,Company,Media & publishing,0,Amende,600000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0207,2023-10-12,2023,GDPR,Company,Media & publishing,0,Amende,600000.0,th_processor,Processors
+CNIL-0206,2023-10-06,2023,GDPR,Company,Tech & online services,1,Amende,20000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0202,2023-09-28,2023,GDPR,Company,Media & publishing,1,Amende,10000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0202,2023-09-28,2023,GDPR,Company,Media & publishing,1,Amende,10000.0,th_information,Information / transparency
+CNIL-0203,2023-09-28,2023,GDPR,Company,Other services,1,Amende,20000.0,th_security,Data security
+CNIL-0203,2023-09-28,2023,GDPR,Company,Other services,1,Amende,20000.0,th_minimisation,Data minimisation
+CNIL-0203,2023-09-28,2023,GDPR,Company,Other services,1,Amende,20000.0,th_information,Information / transparency
+CNIL-0204,2023-09-28,2023,GDPR,Company,Retail,1,Amende,20000.0,th_security,Data security
+CNIL-0204,2023-09-28,2023,GDPR,Company,Retail,1,Amende,20000.0,th_retention,Retention period
+CNIL-0204,2023-09-28,2023,GDPR,Company,Retail,1,Amende,20000.0,th_minimisation,Data minimisation
+CNIL-0204,2023-09-28,2023,GDPR,Company,Retail,1,Amende,20000.0,th_information,Information / transparency
+CNIL-0204,2023-09-28,2023,GDPR,Company,Retail,1,Amende,20000.0,th_sensitive_data,Sensitive data
+CNIL-0204,2023-09-28,2023,GDPR,Company,Retail,1,Amende,20000.0,th_records,Records of processing
+CNIL-0205,2023-09-28,2023,GDPR,Company,Retail,1,Amende,20000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0201,2023-09-18,2023,GDPR,Company,Transport & logistics,0,Amende,200000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0201,2023-09-18,2023,GDPR,Company,Transport & logistics,0,Amende,200000.0,th_minimisation,Data minimisation
+CNIL-0201,2023-09-18,2023,GDPR,Company,Transport & logistics,0,Amende,200000.0,th_sensitive_data,Sensitive data
+CNIL-0200,2023-06-15,2023,GDPR,Company,Marketing & data brokers,0,Amende,40000000.0,th_data_subject_rights,Data subject rights
+CNIL-0200,2023-06-15,2023,GDPR,Company,Marketing & data brokers,0,Amende,40000000.0,th_information,Information / transparency
+CNIL-0200,2023-06-15,2023,GDPR,Company,Marketing & data brokers,0,Amende,40000000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0200,2023-06-15,2023,GDPR,Company,Marketing & data brokers,0,Amende,40000000.0,th_processor,Processors
+CNIL-0199,2023-06-08,2023,GDPR,Company,Other services,0,Amende,150000.0,th_cookies,Cookies
+CNIL-0199,2023-06-08,2023,GDPR,Company,Other services,0,Amende,150000.0,th_security,Data security
+CNIL-0199,2023-06-08,2023,GDPR,Company,Other services,0,Amende,150000.0,th_breach_notification,Breach notification
+CNIL-0199,2023-06-08,2023,GDPR,Company,Other services,0,Amende,150000.0,th_retention,Retention period
+CNIL-0199,2023-06-08,2023,GDPR,Company,Other services,0,Amende,150000.0,th_minimisation,Data minimisation
+CNIL-0199,2023-06-08,2023,GDPR,Company,Other services,0,Amende,150000.0,th_information,Information / transparency
+CNIL-0199,2023-06-08,2023,GDPR,Company,Other services,0,Amende,150000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0199,2023-06-08,2023,GDPR,Company,Other services,0,Amende,150000.0,th_processor,Processors
+CNIL-0199,2023-06-08,2023,GDPR,Company,Other services,0,Amende,150000.0,th_sensitive_data,Sensitive data
+CNIL-0198,2023-05-12,2023,GDPR,Health practitioner,Health practitioner,1,Amende,4500.0,th_data_subject_rights,Data subject rights
+CNIL-0198,2023-05-12,2023,GDPR,Health practitioner,Health practitioner,1,Amende,4500.0,th_cooperation,Cooperation with the CNIL
+CNIL-0197,2023-05-11,2023,GDPR,Company,Health,0,Amende,380000.0,th_cookies,Cookies
+CNIL-0197,2023-05-11,2023,GDPR,Company,Health,0,Amende,380000.0,th_security,Data security
+CNIL-0197,2023-05-11,2023,GDPR,Company,Health,0,Amende,380000.0,th_retention,Retention period
+CNIL-0197,2023-05-11,2023,GDPR,Company,Health,0,Amende,380000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0197,2023-05-11,2023,GDPR,Company,Health,0,Amende,380000.0,th_processor,Processors
+CNIL-0197,2023-05-11,2023,GDPR,Company,Health,0,Amende,380000.0,th_sensitive_data,Sensitive data
+CNIL-0195,2023-04-17,2023,GDPR,Company,Other services,0,Liquidation d'astreinte,10000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0196,2023-04-17,2023,GDPR,Company,Tech & online services,0,Liquidation d'astreinte,5200000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0193,2023-03-28,2023,GDPR,Company,Tech & online services,1,Amende,20000.0,th_security,Data security
+CNIL-0193,2023-03-28,2023,GDPR,Company,Tech & online services,1,Amende,20000.0,th_processor,Processors
+CNIL-0194,2023-03-28,2023,GDPR,Company,Marketing & data brokers,1,Amende,10000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0192,2023-03-16,2023,GDPR,Company,Transport & logistics,0,Amende,125000.0,th_minimisation,Data minimisation
+CNIL-0192,2023-03-16,2023,GDPR,Company,Transport & logistics,0,Amende,125000.0,th_information,Information / transparency
+CNIL-0192,2023-03-16,2023,GDPR,Company,Transport & logistics,0,Amende,125000.0,th_processor,Processors
+CNIL-0191,2023-03-03,2023,GDPR,Company,Other services,1,Amende,15000.0,th_minimisation,Data minimisation
+CNIL-0191,2023-03-03,2023,GDPR,Company,Other services,1,Amende,15000.0,th_information,Information / transparency
+CNIL-0191,2023-03-03,2023,GDPR,Company,Other services,1,Amende,15000.0,th_records,Records of processing
+CNIL-0188,2023-02-08,2023,GDPR,Public sector,Public sector,1,Amende,5000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0188,2023-02-08,2023,GDPR,Public sector,Public sector,1,Amende,5000.0,th_dpo,Data protection officer
+CNIL-0189,2023-02-08,2023,GDPR,Health practitioner,Health practitioner,1,Amende,3000.0,th_data_subject_rights,Data subject rights
+CNIL-0189,2023-02-08,2023,GDPR,Health practitioner,Health practitioner,1,Amende,3000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0190,2023-02-08,2023,GDPR,Company,Retail,1,Amende,10000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0187,2023-01-23,2023,GDPR,Company,Tech & online services,1,Amende,5000.0,th_cookies,Cookies
+CNIL-0187,2023-01-23,2023,GDPR,Company,Tech & online services,1,Amende,5000.0,th_security,Data security
+CNIL-0187,2023-01-23,2023,GDPR,Company,Tech & online services,1,Amende,5000.0,th_data_subject_rights,Data subject rights
+CNIL-0187,2023-01-23,2023,GDPR,Company,Tech & online services,1,Amende,5000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0187,2023-01-23,2023,GDPR,Company,Tech & online services,1,Amende,5000.0,th_information,Information / transparency
+CNIL-0187,2023-01-23,2023,GDPR,Company,Tech & online services,1,Amende,5000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0187,2023-01-23,2023,GDPR,Company,Tech & online services,1,Amende,5000.0,th_records,Records of processing
+CNIL-0244,2022-12-29,2022,GDPR,Company,Tech & online services,0,Amende,8000000.0,th_cookies,Cookies
+CNIL-0244,2022-12-29,2022,GDPR,Company,Tech & online services,0,Amende,8000000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0245,2022-12-29,2022,GDPR,Health practitioner,Health practitioner,1,Amende,5000.0,th_data_subject_rights,Data subject rights
+CNIL-0245,2022-12-29,2022,GDPR,Health practitioner,Health practitioner,1,Amende,5000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0246,2022-12-29,2022,GDPR,Health practitioner,Health practitioner,1,Amende,5000.0,th_data_subject_rights,Data subject rights
+CNIL-0246,2022-12-29,2022,GDPR,Health practitioner,Health practitioner,1,Amende,5000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0247,2022-12-29,2022,GDPR,Public sector,Public sector,1,Amende,10000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0248,2022-12-29,2022,GDPR,Company,Tech & online services,1,Amende,15000.0,th_security,Data security
+CNIL-0248,2022-12-29,2022,GDPR,Company,Tech & online services,1,Amende,15000.0,th_retention,Retention period
+CNIL-0248,2022-12-29,2022,GDPR,Company,Tech & online services,1,Amende,15000.0,th_minimisation,Data minimisation
+CNIL-0248,2022-12-29,2022,GDPR,Company,Tech & online services,1,Amende,15000.0,th_information,Information / transparency
+CNIL-0249,2022-12-29,2022,GDPR,Company,Tech & online services,0,Amende,5000000.0,th_cookies,Cookies
+CNIL-0249,2022-12-29,2022,GDPR,Company,Tech & online services,0,Amende,5000000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0250,2022-12-29,2022,GDPR,Company,Tech & online services,0,Amende,3000000.0,th_cookies,Cookies
+CNIL-0250,2022-12-29,2022,GDPR,Company,Tech & online services,0,Amende,3000000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0243,2022-12-20,2022,GDPR,Company,Other services,0,Non-lieu / relaxe,,th_data_subject_rights,Data subject rights
+CNIL-0243,2022-12-20,2022,GDPR,Company,Other services,0,Non-lieu / relaxe,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0242,2022-12-19,2022,GDPR,Company,Tech & online services,0,Amende,60000000.0,th_cookies,Cookies
+CNIL-0242,2022-12-19,2022,GDPR,Company,Tech & online services,0,Amende,60000000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0241,2022-11-30,2022,GDPR,Company,Telecoms,0,Amende,300000.0,th_security,Data security
+CNIL-0241,2022-11-30,2022,GDPR,Company,Telecoms,0,Amende,300000.0,th_breach_notification,Breach notification
+CNIL-0241,2022-11-30,2022,GDPR,Company,Telecoms,0,Amende,300000.0,th_data_subject_rights,Data subject rights
+CNIL-0240,2022-11-24,2022,GDPR,Company,Energy & utilities,0,Amende,600000.0,th_security,Data security
+CNIL-0240,2022-11-24,2022,GDPR,Company,Energy & utilities,0,Amende,600000.0,th_prospecting,Direct marketing
+CNIL-0240,2022-11-24,2022,GDPR,Company,Energy & utilities,0,Amende,600000.0,th_data_subject_rights,Data subject rights
+CNIL-0240,2022-11-24,2022,GDPR,Company,Energy & utilities,0,Amende,600000.0,th_information,Information / transparency
+CNIL-0239,2022-11-10,2022,GDPR,Company,Tech & online services,0,Amende,800000.0,th_security,Data security
+CNIL-0239,2022-11-10,2022,GDPR,Company,Tech & online services,0,Amende,800000.0,th_data_subject_rights,Data subject rights
+CNIL-0239,2022-11-10,2022,GDPR,Company,Tech & online services,0,Amende,800000.0,th_retention,Retention period
+CNIL-0239,2022-11-10,2022,GDPR,Company,Tech & online services,0,Amende,800000.0,th_information,Information / transparency
+CNIL-0239,2022-11-10,2022,GDPR,Company,Tech & online services,0,Amende,800000.0,th_dpia,Impact assessment (DPIA)
+CNIL-0238,2022-10-17,2022,GDPR,Company,Tech & online services,0,Amende,20000000.0,th_data_subject_rights,Data subject rights
+CNIL-0238,2022-10-17,2022,GDPR,Company,Tech & online services,0,Amende,20000000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0238,2022-10-17,2022,GDPR,Company,Tech & online services,0,Amende,20000000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0237,2022-09-08,2022,GDPR,Company,Retail,0,Amende,250000.0,th_security,Data security
+CNIL-0237,2022-09-08,2022,GDPR,Company,Retail,0,Amende,250000.0,th_retention,Retention period
+CNIL-0236,2022-08-03,2022,GDPR,Company,Retail,0,Amende,600000.0,th_security,Data security
+CNIL-0236,2022-08-03,2022,GDPR,Company,Retail,0,Amende,600000.0,th_prospecting,Direct marketing
+CNIL-0236,2022-08-03,2022,GDPR,Company,Retail,0,Amende,600000.0,th_data_subject_rights,Data subject rights
+CNIL-0236,2022-08-03,2022,GDPR,Company,Retail,0,Amende,600000.0,th_information,Information / transparency
+CNIL-0235,2022-07-07,2022,GDPR,Company,Transport & logistics,0,Amende,175000.0,th_retention,Retention period
+CNIL-0235,2022-07-07,2022,GDPR,Company,Transport & logistics,0,Amende,175000.0,th_minimisation,Data minimisation
+CNIL-0235,2022-07-07,2022,GDPR,Company,Transport & logistics,0,Amende,175000.0,th_information,Information / transparency
+CNIL-0233,2022-06-23,2022,GDPR,Company,Energy & utilities,0,Amende,1000000.0,th_prospecting,Direct marketing
+CNIL-0233,2022-06-23,2022,GDPR,Company,Energy & utilities,0,Amende,1000000.0,th_data_subject_rights,Data subject rights
+CNIL-0233,2022-06-23,2022,GDPR,Company,Energy & utilities,0,Amende,1000000.0,th_information,Information / transparency
+CNIL-0234,2022-06-13,2022,GDPR,Company,Transport & logistics,0,Liquidation d'astreinte,3900.0,th_cooperation,Cooperation with the CNIL
+CNIL-0232,2022-04-15,2022,GDPR,Company,Tech & online services,0,Amende,1500000.0,th_security,Data security
+CNIL-0232,2022-04-15,2022,GDPR,Company,Tech & online services,0,Amende,1500000.0,th_processor,Processors
+CNIL-0231,2022-03-24,2022,GDPR,Legal profession,Legal profession,0,Liquidation d'astreinte,1000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0230,2022-03-21,2022,GDPR,Company,Retail,0,Amende,10000.0,th_security,Data security
+CNIL-0230,2022-03-21,2022,GDPR,Company,Retail,0,Amende,10000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0230,2022-03-21,2022,GDPR,Company,Retail,0,Amende,10000.0,th_retention,Retention period
+CNIL-0230,2022-03-21,2022,GDPR,Company,Retail,0,Amende,10000.0,th_minimisation,Data minimisation
+CNIL-0230,2022-03-21,2022,GDPR,Company,Retail,0,Amende,10000.0,th_information,Information / transparency
+CNIL-0230,2022-03-21,2022,GDPR,Company,Retail,0,Amende,10000.0,th_records,Records of processing
+CNIL-0229,2022-01-22,2022,GDPR,Company,Transport & logistics,0,Amende,3000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0267,2021-12-31,2021,GDPR,Company,Tech & online services,0,Amende,150000000.0,th_cookies,Cookies
+CNIL-0268,2021-12-31,2021,GDPR,Company,Tech & online services,0,Amende,60000000.0,th_cookies,Cookies
+CNIL-0268,2021-12-31,2021,GDPR,Company,Tech & online services,0,Amende,60000000.0,th_information,Information / transparency
+CNIL-0266,2021-12-30,2021,GDPR,Company,Tech & online services,0,Amende,120000.0,th_security,Data security
+CNIL-0266,2021-12-30,2021,GDPR,Company,Tech & online services,0,Amende,120000.0,th_data_subject_rights,Data subject rights
+CNIL-0266,2021-12-30,2021,GDPR,Company,Tech & online services,0,Amende,120000.0,th_retention,Retention period
+CNIL-0266,2021-12-30,2021,GDPR,Company,Tech & online services,0,Amende,120000.0,th_information,Information / transparency
+CNIL-0266,2021-12-30,2021,GDPR,Company,Tech & online services,0,Amende,120000.0,th_processor,Processors
+CNIL-0264,2021-12-28,2021,GDPR,Company,"Banking, insurance & payment",0,Amende,180000.0,th_security,Data security
+CNIL-0264,2021-12-28,2021,GDPR,Company,"Banking, insurance & payment",0,Amende,180000.0,th_breach_notification,Breach notification
+CNIL-0264,2021-12-28,2021,GDPR,Company,"Banking, insurance & payment",0,Amende,180000.0,th_processor,Processors
+CNIL-0265,2021-12-28,2021,GDPR,Company,Telecoms,0,Amende,300000.0,th_security,Data security
+CNIL-0265,2021-12-28,2021,GDPR,Company,Telecoms,0,Amende,300000.0,th_data_subject_rights,Data subject rights
+CNIL-0263,2021-10-29,2021,GDPR,Public sector,Public sector,0,Amende,400000.0,th_security,Data security
+CNIL-0263,2021-10-29,2021,GDPR,Public sector,Public sector,0,Amende,400000.0,th_retention,Retention period
+CNIL-0263,2021-10-29,2021,GDPR,Public sector,Public sector,0,Amende,400000.0,th_minimisation,Data minimisation
+CNIL-0262,2021-10-28,2021,GDPR,Company,Other services,0,Liquidation d'astreinte,65000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0261,2021-10-21,2021,GDPR,Legal profession,Legal profession,0,Amende,3000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0260,2021-09-24,2021,GDPR,Public sector,Public sector,0,Rappel à l'ordre,,th_security,Data security
+CNIL-0260,2021-09-24,2021,GDPR,Public sector,Public sector,0,Rappel à l'ordre,,th_retention,Retention period
+CNIL-0260,2021-09-24,2021,GDPR,Public sector,Public sector,0,Rappel à l'ordre,,th_information,Information / transparency
+CNIL-0260,2021-09-24,2021,GDPR,Public sector,Public sector,0,Rappel à l'ordre,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0259,2021-09-15,2021,GDPR,Company,Marketing & data brokers,0,Amende,3000.0,th_data_subject_rights,Data subject rights
+CNIL-0259,2021-09-15,2021,GDPR,Company,Marketing & data brokers,0,Amende,3000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0259,2021-09-15,2021,GDPR,Company,Marketing & data brokers,0,Amende,3000.0,th_records,Records of processing
+CNIL-0258,2021-07-27,2021,GDPR,Company,Media & publishing,0,Amende,50000.0,th_cookies,Cookies
+CNIL-0258,2021-07-27,2021,GDPR,Company,Media & publishing,0,Amende,50000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0257,2021-07-26,2021,GDPR,Company,Health,0,Amende,400000.0,th_information,Information / transparency
+CNIL-0257,2021-07-26,2021,GDPR,Company,Health,0,Amende,400000.0,th_processor,Processors
+CNIL-0256,2021-07-20,2021,GDPR,Company,"Banking, insurance & payment",0,Amende,1750000.0,th_retention,Retention period
+CNIL-0256,2021-07-20,2021,GDPR,Company,"Banking, insurance & payment",0,Amende,1750000.0,th_information,Information / transparency
+CNIL-0255,2021-06-14,2021,GDPR,Company,Tech & online services,0,Amende,500000.0,th_security,Data security
+CNIL-0255,2021-06-14,2021,GDPR,Company,Tech & online services,0,Amende,500000.0,th_prospecting,Direct marketing
+CNIL-0255,2021-06-14,2021,GDPR,Company,Tech & online services,0,Amende,500000.0,th_data_subject_rights,Data subject rights
+CNIL-0255,2021-06-14,2021,GDPR,Company,Tech & online services,0,Amende,500000.0,th_retention,Retention period
+CNIL-0255,2021-06-14,2021,GDPR,Company,Tech & online services,0,Amende,500000.0,th_information,Information / transparency
+CNIL-0255,2021-06-14,2021,GDPR,Company,Tech & online services,0,Amende,500000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0254,2021-06-03,2021,GDPR,Company,Tech & online services,0,Amende,10000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0253,2021-01-12,2021,GDPR,Public sector,Public sector,0,Rappel à l'ordre,,th_information,Information / transparency
+CNIL-0253,2021-01-12,2021,GDPR,Public sector,Public sector,0,Rappel à l'ordre,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0253,2021-01-12,2021,GDPR,Public sector,Public sector,0,Rappel à l'ordre,,th_dpia,Impact assessment (DPIA)
+CNIL-0252,2021-01-11,2021,GDPR,Company,Tech & online services,0,Amende,75000.0,th_security,Data security
+CNIL-0251,2021-01-06,2021,GDPR,Company,Retail,0,Amende,250000.0,th_security,Data security
+CNIL-0251,2021-01-06,2021,GDPR,Company,Retail,0,Amende,250000.0,th_data_subject_rights,Data subject rights
+CNIL-0282,2020-12-08,2020,GDPR,Company,Other services,0,Injonction,,th_security,Data security
+CNIL-0282,2020-12-08,2020,GDPR,Company,Other services,0,Injonction,,th_retention,Retention period
+CNIL-0282,2020-12-08,2020,GDPR,Company,Other services,0,Injonction,,th_minimisation,Data minimisation
+CNIL-0283,2020-12-08,2020,GDPR,Company,Transport & logistics,0,Amende,20000.0,th_security,Data security
+CNIL-0283,2020-12-08,2020,GDPR,Company,Transport & logistics,0,Amende,20000.0,th_data_subject_rights,Data subject rights
+CNIL-0283,2020-12-08,2020,GDPR,Company,Transport & logistics,0,Amende,20000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0277,2020-12-07,2020,GDPR,Company,Tech & online services,0,Amende,100000000.0,th_cookies,Cookies
+CNIL-0277,2020-12-07,2020,GDPR,Company,Tech & online services,0,Amende,100000000.0,th_data_subject_rights,Data subject rights
+CNIL-0277,2020-12-07,2020,GDPR,Company,Tech & online services,0,Amende,100000000.0,th_information,Information / transparency
+CNIL-0277,2020-12-07,2020,GDPR,Company,Tech & online services,0,Amende,100000000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0278,2020-12-07,2020,GDPR,Company,Retail,0,Amende,35000000.0,th_cookies,Cookies
+CNIL-0278,2020-12-07,2020,GDPR,Company,Retail,0,Amende,35000000.0,th_information,Information / transparency
+CNIL-0279,2020-12-07,2020,GDPR,Health practitioner,Health practitioner,0,Amende,3000.0,th_security,Data security
+CNIL-0279,2020-12-07,2020,GDPR,Health practitioner,Health practitioner,0,Amende,3000.0,th_breach_notification,Breach notification
+CNIL-0280,2020-12-07,2020,GDPR,Health practitioner,Health practitioner,0,Amende,6000.0,th_security,Data security
+CNIL-0280,2020-12-07,2020,GDPR,Health practitioner,Health practitioner,0,Amende,6000.0,th_breach_notification,Breach notification
+CNIL-0281,2020-12-07,2020,GDPR,Company,Marketing & data brokers,0,Amende,7300.0,th_data_subject_rights,Data subject rights
+CNIL-0281,2020-12-07,2020,GDPR,Company,Marketing & data brokers,0,Amende,7300.0,th_retention,Retention period
+CNIL-0281,2020-12-07,2020,GDPR,Company,Marketing & data brokers,0,Amende,7300.0,th_minimisation,Data minimisation
+CNIL-0281,2020-12-07,2020,GDPR,Company,Marketing & data brokers,0,Amende,7300.0,th_information,Information / transparency
+CNIL-0281,2020-12-07,2020,GDPR,Company,Marketing & data brokers,0,Amende,7300.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0281,2020-12-07,2020,GDPR,Company,Marketing & data brokers,0,Amende,7300.0,th_processor,Processors
+CNIL-0276,2020-12-03,2020,GDPR,Company,Transport & logistics,0,Amende,3000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0273,2020-11-18,2020,GDPR,Company,Retail,0,Amende,2250000.0,th_cookies,Cookies
+CNIL-0273,2020-11-18,2020,GDPR,Company,Retail,0,Amende,2250000.0,th_security,Data security
+CNIL-0273,2020-11-18,2020,GDPR,Company,Retail,0,Amende,2250000.0,th_data_subject_rights,Data subject rights
+CNIL-0273,2020-11-18,2020,GDPR,Company,Retail,0,Amende,2250000.0,th_retention,Retention period
+CNIL-0273,2020-11-18,2020,GDPR,Company,Retail,0,Amende,2250000.0,th_information,Information / transparency
+CNIL-0274,2020-11-18,2020,GDPR,Company,"Banking, insurance & payment",0,Amende,800000.0,th_cookies,Cookies
+CNIL-0274,2020-11-18,2020,GDPR,Company,"Banking, insurance & payment",0,Amende,800000.0,th_information,Information / transparency
+CNIL-0274,2020-11-18,2020,GDPR,Company,"Banking, insurance & payment",0,Amende,800000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0275,2020-11-18,2020,GDPR,Company,Retail,0,Amende,150000.0,th_security,Data security
+CNIL-0270,2020-09-03,2020,GDPR,Political & non-profit,Political & non-profit,0,Non-lieu / relaxe,,th_cooperation,Cooperation with the CNIL
+CNIL-0271,2020-09-03,2020,GDPR,Political & non-profit,Political & non-profit,0,Rappel à l'ordre,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0272,2020-09-03,2020,GDPR,Public sector,Public sector,0,Rappel à l'ordre,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0269,2020-07-28,2020,GDPR,Company,Retail,0,Amende,250000.0,th_security,Data security
+CNIL-0269,2020-07-28,2020,GDPR,Company,Retail,0,Amende,250000.0,th_retention,Retention period
+CNIL-0269,2020-07-28,2020,GDPR,Company,Retail,0,Amende,250000.0,th_minimisation,Data minimisation
+CNIL-0269,2020-07-28,2020,GDPR,Company,Retail,0,Amende,250000.0,th_information,Information / transparency
+CNIL-0293,2019-12-30,2019,GDPR,Company,Other services,0,Amende,,th_security,Data security
+CNIL-0293,2019-12-30,2019,GDPR,Company,Other services,0,Amende,,th_retention,Retention period
+CNIL-0293,2019-12-30,2019,GDPR,Company,Other services,0,Amende,,th_information,Information / transparency
+CNIL-0293,2019-12-30,2019,GDPR,Company,Other services,0,Amende,,th_processor,Processors
+CNIL-0292,2019-11-21,2019,GDPR,Company,Energy & utilities,0,Amende,500000.0,th_data_subject_rights,Data subject rights
+CNIL-0292,2019-11-21,2019,GDPR,Company,Energy & utilities,0,Amende,500000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0292,2019-11-21,2019,GDPR,Company,Energy & utilities,0,Amende,500000.0,th_minimisation,Data minimisation
+CNIL-0292,2019-11-21,2019,GDPR,Company,Energy & utilities,0,Amende,500000.0,th_information,Information / transparency
+CNIL-0291,2019-10-10,2019,GDPR,Company,Other services,0,Amende,,th_security,Data security
+CNIL-0291,2019-10-10,2019,GDPR,Company,Other services,0,Amende,,th_data_subject_rights,Data subject rights
+CNIL-0290,2019-07-18,2019,GDPR,Company,"Banking, insurance & payment",0,Amende,180000.0,th_security,Data security
+CNIL-0289,2019-06-13,2019,GDPR,Company,Other services,0,Amende,20000.0,th_security,Data security
+CNIL-0289,2019-06-13,2019,GDPR,Company,Other services,0,Amende,20000.0,th_minimisation,Data minimisation
+CNIL-0289,2019-06-13,2019,GDPR,Company,Other services,0,Amende,20000.0,th_information,Information / transparency
+CNIL-0289,2019-06-13,2019,GDPR,Company,Other services,0,Amende,20000.0,th_sensitive_data,Sensitive data
+CNIL-0288,2019-05-28,2019,GDPR,Company,Real estate & construction,0,Amende,400000.0,th_security,Data security
+CNIL-0288,2019-05-28,2019,GDPR,Company,Real estate & construction,0,Amende,400000.0,th_retention,Retention period
+CNIL-0285,2019-01-31,2019,GDPR,Company,Tech & online services,0,Non-lieu / relaxe,,th_data_subject_rights,Data subject rights
+CNIL-0286,2019-01-31,2019,GDPR,Company,Real estate & construction,0,Non-lieu / relaxe,,th_security,Data security
+CNIL-0286,2019-01-31,2019,GDPR,Company,Real estate & construction,0,Non-lieu / relaxe,,th_retention,Retention period
+CNIL-0287,2019-01-31,2019,GDPR,Public sector,Public sector,0,Injonction,,th_security,Data security
+CNIL-0284,2019-01-21,2019,GDPR,Company,Tech & online services,0,Amende,50000000.0,th_information,Information / transparency
+CNIL-0284,2019-01-21,2019,GDPR,Company,Tech & online services,0,Amende,50000000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0284,2019-01-21,2019,GDPR,Company,Tech & online services,0,Amende,50000000.0,th_sensitive_data,Sensitive data
+CNIL-0305,2018-12-26,2018,GDPR,Company,Telecoms,0,Amende,250000.0,th_security,Data security
+CNIL-0304,2018-12-19,2018,GDPR,Company,Transport & logistics,0,Amende,400000.0,th_security,Data security
+CNIL-0302,2018-09-06,2018,GDPR,Political & non-profit,Political & non-profit,0,Amende,30000.0,th_security,Data security
+CNIL-0303,2018-09-06,2018,GDPR,Company,Other services,0,Amende,10000.0,th_security,Data security
+CNIL-0303,2018-09-06,2018,GDPR,Company,Other services,0,Amende,10000.0,th_minimisation,Data minimisation
+CNIL-0303,2018-09-06,2018,GDPR,Company,Other services,0,Amende,10000.0,th_information,Information / transparency
+CNIL-0303,2018-09-06,2018,GDPR,Company,Other services,0,Amende,10000.0,th_sensitive_data,Sensitive data
+CNIL-0303,2018-09-06,2018,GDPR,Company,Other services,0,Amende,10000.0,th_records,Records of processing
+CNIL-0298,2018-07-24,2018,GDPR,Company,Media & publishing,0,Non-lieu / relaxe,,th_security,Data security
+CNIL-0299,2018-07-24,2018,GDPR,Company,Tech & online services,0,Amende,50000.0,th_security,Data security
+CNIL-0300,2018-07-24,2018,GDPR,Company,Real estate & construction,0,Amende,30000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0301,2018-07-24,2018,GDPR,Company,Other services,0,Amende,,th_cooperation,Cooperation with the CNIL
+CNIL-0297,2018-06-26,2018,GDPR,Company,Transport & logistics,0,Avertissement,,th_data_subject_rights,Data subject rights
+CNIL-0297,2018-06-26,2018,GDPR,Company,Transport & logistics,0,Avertissement,,th_cooperation,Cooperation with the CNIL
+CNIL-0296,2018-06-21,2018,GDPR,Political & non-profit,Political & non-profit,0,Amende,75000.0,th_security,Data security
+CNIL-0295,2018-05-07,2018,Pre-GDPR,Company,Retail,0,Amende,250000.0,th_security,Data security
+CNIL-0294,2018-01-08,2018,Pre-GDPR,Company,Retail,0,Amende,100000.0,th_security,Data security
+CNIL-0318,2017-12-21,2017,Pre-GDPR,Public sector,Public sector,0,Avertissement,,th_retention,Retention period
+CNIL-0318,2017-12-21,2017,Pre-GDPR,Public sector,Public sector,0,Avertissement,,th_minimisation,Data minimisation
+CNIL-0319,2017-12-21,2017,Pre-GDPR,Company,Telecoms,0,Amende,,th_security,Data security
+CNIL-0319,2017-12-21,2017,Pre-GDPR,Company,Telecoms,0,Amende,,th_breach_notification,Breach notification
+CNIL-0319,2017-12-21,2017,Pre-GDPR,Company,Telecoms,0,Amende,,th_data_subject_rights,Data subject rights
+CNIL-0317,2017-11-16,2017,Pre-GDPR,Company,Tech & online services,0,Amende,25000.0,th_security,Data security
+CNIL-0317,2017-11-16,2017,Pre-GDPR,Company,Tech & online services,0,Amende,25000.0,th_breach_notification,Breach notification
+CNIL-0317,2017-11-16,2017,Pre-GDPR,Company,Tech & online services,0,Amende,25000.0,th_data_subject_rights,Data subject rights
+CNIL-0316,2017-07-20,2017,Pre-GDPR,Company,Transport & logistics,0,Avertissement,,th_security,Data security
+CNIL-0316,2017-07-20,2017,Pre-GDPR,Company,Transport & logistics,0,Avertissement,,th_breach_notification,Breach notification
+CNIL-0316,2017-07-20,2017,Pre-GDPR,Company,Transport & logistics,0,Avertissement,,th_data_subject_rights,Data subject rights
+CNIL-0315,2017-07-18,2017,Pre-GDPR,Company,Transport & logistics,0,Amende,40000.0,th_security,Data security
+CNIL-0315,2017-07-18,2017,Pre-GDPR,Company,Transport & logistics,0,Amende,40000.0,th_breach_notification,Breach notification
+CNIL-0315,2017-07-18,2017,Pre-GDPR,Company,Transport & logistics,0,Amende,40000.0,th_data_subject_rights,Data subject rights
+CNIL-0314,2017-06-15,2017,Pre-GDPR,Company,Real estate & construction,0,Amende,,th_security,Data security
+CNIL-0314,2017-06-15,2017,Pre-GDPR,Company,Real estate & construction,0,Amende,,th_cooperation,Cooperation with the CNIL
+CNIL-0314,2017-06-15,2017,Pre-GDPR,Company,Real estate & construction,0,Amende,,th_minimisation,Data minimisation
+CNIL-0312,2017-05-18,2017,Pre-GDPR,Company,Media & publishing,0,Amende,,th_cookies,Cookies
+CNIL-0312,2017-05-18,2017,Pre-GDPR,Company,Media & publishing,0,Amende,,th_data_subject_rights,Data subject rights
+CNIL-0312,2017-05-18,2017,Pre-GDPR,Company,Media & publishing,0,Amende,,th_cooperation,Cooperation with the CNIL
+CNIL-0312,2017-05-18,2017,Pre-GDPR,Company,Media & publishing,0,Amende,,th_retention,Retention period
+CNIL-0312,2017-05-18,2017,Pre-GDPR,Company,Media & publishing,0,Amende,,th_information,Information / transparency
+CNIL-0312,2017-05-18,2017,Pre-GDPR,Company,Media & publishing,0,Amende,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0313,2017-05-18,2017,Pre-GDPR,Health practitioner,Health practitioner,0,Amende,,th_data_subject_rights,Data subject rights
+CNIL-0313,2017-05-18,2017,Pre-GDPR,Health practitioner,Health practitioner,0,Amende,,th_cooperation,Cooperation with the CNIL
+CNIL-0311,2017-04-27,2017,Pre-GDPR,Company,Tech & online services,0,Amende,150000.0,th_cookies,Cookies
+CNIL-0311,2017-04-27,2017,Pre-GDPR,Company,Tech & online services,0,Amende,150000.0,th_data_subject_rights,Data subject rights
+CNIL-0311,2017-04-27,2017,Pre-GDPR,Company,Tech & online services,0,Amende,150000.0,th_retention,Retention period
+CNIL-0311,2017-04-27,2017,Pre-GDPR,Company,Tech & online services,0,Amende,150000.0,th_information,Information / transparency
+CNIL-0311,2017-04-27,2017,Pre-GDPR,Company,Tech & online services,0,Amende,150000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0311,2017-04-27,2017,Pre-GDPR,Company,Tech & online services,0,Amende,150000.0,th_sensitive_data,Sensitive data
+CNIL-0307,2017-04-13,2017,Pre-GDPR,Company,Media & publishing,0,Avertissement,,th_retention,Retention period
+CNIL-0307,2017-04-13,2017,Pre-GDPR,Company,Media & publishing,0,Avertissement,,th_minimisation,Data minimisation
+CNIL-0307,2017-04-13,2017,Pre-GDPR,Company,Media & publishing,0,Avertissement,,th_sensitive_data,Sensitive data
+CNIL-0308,2017-04-13,2017,Pre-GDPR,Company,Transport & logistics,0,Amende,,th_security,Data security
+CNIL-0308,2017-04-13,2017,Pre-GDPR,Company,Transport & logistics,0,Amende,,th_retention,Retention period
+CNIL-0309,2017-04-13,2017,Pre-GDPR,Political & non-profit,Political & non-profit,0,Avertissement,,th_security,Data security
+CNIL-0310,2017-04-13,2017,Pre-GDPR,Company,Real estate & construction,0,Amende,,th_security,Data security
+CNIL-0310,2017-04-13,2017,Pre-GDPR,Company,Real estate & construction,0,Amende,,th_cooperation,Cooperation with the CNIL
+CNIL-0310,2017-04-13,2017,Pre-GDPR,Company,Real estate & construction,0,Amende,,th_retention,Retention period
+CNIL-0310,2017-04-13,2017,Pre-GDPR,Company,Real estate & construction,0,Amende,,th_information,Information / transparency
+CNIL-0320,2016-12-15,2016,Pre-GDPR,Political & non-profit,Political & non-profit,0,Avertissement,,th_security,Data security
+CNIL-0321,2016-12-15,2016,Pre-GDPR,Company,Tech & online services,0,Amende,20000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0322,2016-12-15,2016,Pre-GDPR,Company,Tech & online services,0,Amende,10000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0323,2016-11-03,2016,Pre-GDPR,Company,Retail,0,Avertissement,,th_security,Data security
+CNIL-0324,2016-10-13,2016,Pre-GDPR,Political & non-profit,Political & non-profit,0,Amende,,th_security,Data security
+CNIL-0326,2016-09-20,2016,Pre-GDPR,Company,Retail,0,Avertissement,,th_security,Data security
+CNIL-0326,2016-09-20,2016,Pre-GDPR,Company,Retail,0,Avertissement,,th_retention,Retention period
+CNIL-0325,2016-09-13,2016,Pre-GDPR,Company,"Banking, insurance & payment",0,Avertissement,,th_security,Data security
+CNIL-0327,2016-07-07,2016,Pre-GDPR,Political & non-profit,Political & non-profit,0,Avertissement,,th_security,Data security
+CNIL-0328,2016-07-07,2016,Pre-GDPR,Company,Telecoms,0,Avertissement,,th_security,Data security
+CNIL-0329,2016-07-07,2016,Pre-GDPR,Company,Retail,0,Amende,,th_security,Data security
+CNIL-0329,2016-07-07,2016,Pre-GDPR,Company,Retail,0,Amende,,th_retention,Retention period
+CNIL-0329,2016-07-07,2016,Pre-GDPR,Company,Retail,0,Amende,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0330,2016-04-21,2016,Pre-GDPR,Company,Retail,0,Avertissement,,th_security,Data security
+CNIL-0331,2016-03-10,2016,Pre-GDPR,Company,Tech & online services,0,Amende,100000.0,th_data_subject_rights,Data subject rights
+CNIL-0341,2015-12-10,2015,Pre-GDPR,Company,"Banking, insurance & payment",0,Avertissement,,th_security,Data security
+CNIL-0340,2015-11-05,2015,Pre-GDPR,Company,Retail,0,Amende,50000.0,th_security,Data security
+CNIL-0340,2015-11-05,2015,Pre-GDPR,Company,Retail,0,Amende,50000.0,th_processor,Processors
+CNIL-0339,2015-06-18,2015,Pre-GDPR,Company,Retail,0,Avertissement,,th_security,Data security
+CNIL-0338,2015-06-01,2015,Pre-GDPR,Company,Media & publishing,0,Amende,15000.0,th_prospecting,Direct marketing
+CNIL-0338,2015-06-01,2015,Pre-GDPR,Company,Media & publishing,0,Amende,15000.0,th_retention,Retention period
+CNIL-0338,2015-06-01,2015,Pre-GDPR,Company,Media & publishing,0,Amende,15000.0,th_information,Information / transparency
+CNIL-0337,2015-05-18,2015,Pre-GDPR,Company,Tech & online services,0,Amende,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0336,2015-04-09,2015,Pre-GDPR,Public sector,Public sector,0,Avertissement,,th_minimisation,Data minimisation
+CNIL-0336,2015-04-09,2015,Pre-GDPR,Public sector,Public sector,0,Avertissement,,th_information,Information / transparency
+CNIL-0333,2015-02-12,2015,Pre-GDPR,Individual,Individual,0,Avertissement,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0334,2015-02-12,2015,Pre-GDPR,Individual,Individual,0,Avertissement,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0335,2015-02-12,2015,Pre-GDPR,Political & non-profit,Political & non-profit,0,Avertissement,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0342,2014-11-27,2014,Pre-GDPR,Company,Other services,0,Amende,3000.0,th_data_subject_rights,Data subject rights
+CNIL-0342,2014-11-27,2014,Pre-GDPR,Company,Other services,0,Amende,3000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0343,2014-11-27,2014,Pre-GDPR,Company,Tech & online services,0,Avertissement,,th_security,Data security
+CNIL-0344,2014-11-20,2014,Pre-GDPR,Company,Media & publishing,0,Non-lieu / relaxe,,th_data_subject_rights,Data subject rights
+CNIL-0344,2014-11-20,2014,Pre-GDPR,Company,Media & publishing,0,Non-lieu / relaxe,,th_cooperation,Cooperation with the CNIL
+CNIL-0345,2014-09-25,2014,Pre-GDPR,Public sector,Public sector,0,Avertissement,,th_security,Data security
+CNIL-0345,2014-09-25,2014,Pre-GDPR,Public sector,Public sector,0,Avertissement,,th_retention,Retention period
+CNIL-0346,2014-08-07,2014,Pre-GDPR,Company,"Banking, insurance & payment",0,Avertissement,,th_security,Data security
+CNIL-0346,2014-08-07,2014,Pre-GDPR,Company,"Banking, insurance & payment",0,Avertissement,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0347,2014-08-07,2014,Pre-GDPR,Company,Telecoms,0,Avertissement,,th_security,Data security
+CNIL-0347,2014-08-07,2014,Pre-GDPR,Company,Telecoms,0,Avertissement,,th_cooperation,Cooperation with the CNIL
+CNIL-0347,2014-08-07,2014,Pre-GDPR,Company,Telecoms,0,Avertissement,,th_minimisation,Data minimisation
+CNIL-0347,2014-08-07,2014,Pre-GDPR,Company,Telecoms,0,Avertissement,,th_information,Information / transparency
+CNIL-0347,2014-08-07,2014,Pre-GDPR,Company,Telecoms,0,Avertissement,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0348,2014-07-22,2014,Pre-GDPR,Company,Transport & logistics,0,Amende,5000.0,th_security,Data security
+CNIL-0348,2014-07-22,2014,Pre-GDPR,Company,Transport & logistics,0,Amende,5000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0348,2014-07-22,2014,Pre-GDPR,Company,Transport & logistics,0,Amende,5000.0,th_minimisation,Data minimisation
+CNIL-0348,2014-07-22,2014,Pre-GDPR,Company,Transport & logistics,0,Amende,5000.0,th_information,Information / transparency
+CNIL-0348,2014-07-22,2014,Pre-GDPR,Company,Transport & logistics,0,Amende,5000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0349,2014-07-17,2014,Pre-GDPR,Company,Retail,0,Amende,5000.0,th_security,Data security
+CNIL-0349,2014-07-17,2014,Pre-GDPR,Company,Retail,0,Amende,5000.0,th_retention,Retention period
+CNIL-0349,2014-07-17,2014,Pre-GDPR,Company,Retail,0,Amende,5000.0,th_minimisation,Data minimisation
+CNIL-0349,2014-07-17,2014,Pre-GDPR,Company,Retail,0,Amende,5000.0,th_information,Information / transparency
+CNIL-0350,2014-07-17,2014,Pre-GDPR,Political & non-profit,Political & non-profit,0,Amende,3000.0,th_security,Data security
+CNIL-0350,2014-07-17,2014,Pre-GDPR,Political & non-profit,Political & non-profit,0,Amende,3000.0,th_information,Information / transparency
+CNIL-0352,2014-07-17,2014,Pre-GDPR,Company,Retail,0,Non-lieu / relaxe,,th_minimisation,Data minimisation
+CNIL-0353,2014-06-26,2014,Pre-GDPR,Company,Other services,0,Avertissement,,th_security,Data security
+CNIL-0353,2014-06-26,2014,Pre-GDPR,Company,Other services,0,Avertissement,,th_cooperation,Cooperation with the CNIL
+CNIL-0353,2014-06-26,2014,Pre-GDPR,Company,Other services,0,Avertissement,,th_information,Information / transparency
+CNIL-0354,2014-06-12,2014,Pre-GDPR,Company,Transport & logistics,0,Avertissement,,th_security,Data security
+CNIL-0354,2014-06-12,2014,Pre-GDPR,Company,Transport & logistics,0,Avertissement,,th_retention,Retention period
+CNIL-0354,2014-06-12,2014,Pre-GDPR,Company,Transport & logistics,0,Avertissement,,th_minimisation,Data minimisation
+CNIL-0355,2014-01-29,2014,Pre-GDPR,Political & non-profit,Political & non-profit,0,Amende,10000.0,th_data_subject_rights,Data subject rights
+CNIL-0356,2014-01-29,2014,Pre-GDPR,Political & non-profit,Political & non-profit,0,Amende,1.0,th_data_subject_rights,Data subject rights
+CNIL-0356,2014-01-29,2014,Pre-GDPR,Political & non-profit,Political & non-profit,0,Amende,1.0,th_cooperation,Cooperation with the CNIL
+CNIL-0356,2014-01-29,2014,Pre-GDPR,Political & non-profit,Political & non-profit,0,Amende,1.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0357,2014-01-29,2014,Pre-GDPR,Company,Retail,0,Avertissement,,th_minimisation,Data minimisation
+CNIL-0358,2014-01-29,2014,Pre-GDPR,Company,Transport & logistics,0,Amende,10000.0,th_minimisation,Data minimisation
+CNIL-0358,2014-01-29,2014,Pre-GDPR,Company,Transport & logistics,0,Amende,10000.0,th_information,Information / transparency
+CNIL-0359,2014-01-03,2014,Pre-GDPR,Company,Tech & online services,0,Amende,150000.0,th_retention,Retention period
+CNIL-0359,2014-01-03,2014,Pre-GDPR,Company,Tech & online services,0,Amende,150000.0,th_information,Information / transparency
+CNIL-0359,2014-01-03,2014,Pre-GDPR,Company,Tech & online services,0,Amende,150000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0360,2013-12-12,2013,Pre-GDPR,Company,Health,0,Amende,10000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0360,2013-12-12,2013,Pre-GDPR,Company,Health,0,Amende,10000.0,th_information,Information / transparency
+CNIL-0360,2013-12-12,2013,Pre-GDPR,Company,Health,0,Amende,10000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0361,2013-11-23,2013,Pre-GDPR,Company,Retail,0,Amende,3000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0361,2013-11-23,2013,Pre-GDPR,Company,Retail,0,Amende,3000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0362,2013-10-24,2013,Pre-GDPR,Company,Other services,0,Non-lieu / relaxe,,th_data_subject_rights,Data subject rights
+CNIL-0362,2013-10-24,2013,Pre-GDPR,Company,Other services,0,Non-lieu / relaxe,,th_cooperation,Cooperation with the CNIL
+CNIL-0363,2013-10-24,2013,Pre-GDPR,Company,Telecoms,0,Amende,10000.0,th_security,Data security
+CNIL-0363,2013-10-24,2013,Pre-GDPR,Company,Telecoms,0,Amende,10000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0363,2013-10-24,2013,Pre-GDPR,Company,Telecoms,0,Amende,10000.0,th_information,Information / transparency
+CNIL-0363,2013-10-24,2013,Pre-GDPR,Company,Telecoms,0,Amende,10000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0364,2013-10-24,2013,Pre-GDPR,Company,Telecoms,0,Amende,10000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0364,2013-10-24,2013,Pre-GDPR,Company,Telecoms,0,Amende,10000.0,th_information,Information / transparency
+CNIL-0364,2013-10-24,2013,Pre-GDPR,Company,Telecoms,0,Amende,10000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0365,2013-07-25,2013,Pre-GDPR,Public sector,Public sector,0,Non-lieu / relaxe,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0366,2013-07-18,2013,Pre-GDPR,Public sector,Public sector,0,Avertissement,,th_security,Data security
+CNIL-0366,2013-07-18,2013,Pre-GDPR,Public sector,Public sector,0,Avertissement,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0368,2013-05-30,2013,Pre-GDPR,Political & non-profit,Political & non-profit,0,Amende,10000.0,th_security,Data security
+CNIL-0368,2013-05-30,2013,Pre-GDPR,Political & non-profit,Political & non-profit,0,Amende,10000.0,th_minimisation,Data minimisation
+CNIL-0368,2013-05-30,2013,Pre-GDPR,Political & non-profit,Political & non-profit,0,Amende,10000.0,th_information,Information / transparency
+CNIL-0369,2013-05-16,2013,Pre-GDPR,Public sector,Public sector,0,Avertissement,,th_cooperation,Cooperation with the CNIL
+CNIL-0369,2013-05-16,2013,Pre-GDPR,Public sector,Public sector,0,Avertissement,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0370,2013-04-11,2013,Pre-GDPR,Company,Other services,0,Avertissement,,th_security,Data security
+CNIL-0371,2013-03-21,2013,Pre-GDPR,Political & non-profit,Political & non-profit,0,Avertissement,,th_security,Data security
+CNIL-0371,2013-03-21,2013,Pre-GDPR,Political & non-profit,Political & non-profit,0,Avertissement,,th_retention,Retention period
+CNIL-0371,2013-03-21,2013,Pre-GDPR,Political & non-profit,Political & non-profit,0,Avertissement,,th_minimisation,Data minimisation
+CNIL-0371,2013-03-21,2013,Pre-GDPR,Political & non-profit,Political & non-profit,0,Avertissement,,th_information,Information / transparency
+CNIL-0371,2013-03-21,2013,Pre-GDPR,Political & non-profit,Political & non-profit,0,Avertissement,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0372,2013-01-10,2013,Pre-GDPR,Political & non-profit,Political & non-profit,0,Amende,,th_minimisation,Data minimisation
+CNIL-0373,2012-12-03,2012,Pre-GDPR,Company,Other services,0,Non-lieu / relaxe,,th_data_subject_rights,Data subject rights
+CNIL-0374,2012-11-08,2012,Pre-GDPR,Public sector,Public sector,0,Non-lieu / relaxe,,th_security,Data security
+CNIL-0374,2012-11-08,2012,Pre-GDPR,Public sector,Public sector,0,Non-lieu / relaxe,,th_information,Information / transparency
+CNIL-0374,2012-11-08,2012,Pre-GDPR,Public sector,Public sector,0,Non-lieu / relaxe,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0375,2012-09-20,2012,Pre-GDPR,Public sector,Public sector,0,Avertissement,,th_security,Data security
+CNIL-0375,2012-09-20,2012,Pre-GDPR,Public sector,Public sector,0,Avertissement,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0376,2012-07-19,2012,Pre-GDPR,Company,Retail,0,Avertissement,,th_security,Data security
+CNIL-0376,2012-07-19,2012,Pre-GDPR,Company,Retail,0,Avertissement,,th_retention,Retention period
+CNIL-0376,2012-07-19,2012,Pre-GDPR,Company,Retail,0,Avertissement,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0377,2012-06-22,2012,Pre-GDPR,Company,Energy & utilities,0,Amende,10000.0,th_data_subject_rights,Data subject rights
+CNIL-0377,2012-06-22,2012,Pre-GDPR,Company,Energy & utilities,0,Amende,10000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0378,2012-06-21,2012,Pre-GDPR,Company,Tech & online services,0,Avertissement,,th_security,Data security
+CNIL-0379,2012-06-21,2012,Pre-GDPR,Company,Transport & logistics,0,Avertissement,,th_minimisation,Data minimisation
+CNIL-0379,2012-06-21,2012,Pre-GDPR,Company,Transport & logistics,0,Avertissement,,th_information,Information / transparency
+CNIL-0379,2012-06-21,2012,Pre-GDPR,Company,Transport & logistics,0,Avertissement,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0380,2012-06-01,2012,Pre-GDPR,Company,Tech & online services,0,Avertissement,,th_data_subject_rights,Data subject rights
+CNIL-0380,2012-06-01,2012,Pre-GDPR,Company,Tech & online services,0,Avertissement,,th_cooperation,Cooperation with the CNIL
+CNIL-0381,2012-05-24,2012,Pre-GDPR,Political & non-profit,Political & non-profit,0,Avertissement,,th_retention,Retention period
+CNIL-0381,2012-05-24,2012,Pre-GDPR,Political & non-profit,Political & non-profit,0,Avertissement,,th_information,Information / transparency
+CNIL-0381,2012-05-24,2012,Pre-GDPR,Political & non-profit,Political & non-profit,0,Avertissement,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0382,2012-05-24,2012,Pre-GDPR,Company,Retail,0,Avertissement,,th_security,Data security
+CNIL-0382,2012-05-24,2012,Pre-GDPR,Company,Retail,0,Avertissement,,th_information,Information / transparency
+CNIL-0382,2012-05-24,2012,Pre-GDPR,Company,Retail,0,Avertissement,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0383,2012-05-24,2012,Pre-GDPR,Company,Retail,0,Avertissement,,th_security,Data security
+CNIL-0383,2012-05-24,2012,Pre-GDPR,Company,Retail,0,Avertissement,,th_retention,Retention period
+CNIL-0383,2012-05-24,2012,Pre-GDPR,Company,Retail,0,Avertissement,,th_information,Information / transparency
+CNIL-0383,2012-05-24,2012,Pre-GDPR,Company,Retail,0,Avertissement,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0384,2012-05-03,2012,Pre-GDPR,Public sector,Public sector,0,Amende,1000.0,th_minimisation,Data minimisation
+CNIL-0384,2012-05-03,2012,Pre-GDPR,Public sector,Public sector,0,Amende,1000.0,th_information,Information / transparency
+CNIL-0385,2012-03-29,2012,Pre-GDPR,Public sector,Public sector,0,Avertissement,,th_security,Data security
+CNIL-0385,2012-03-29,2012,Pre-GDPR,Public sector,Public sector,0,Avertissement,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0386,2012-02-16,2012,Pre-GDPR,Political & non-profit,Political & non-profit,0,Amende,5000.0,th_data_subject_rights,Data subject rights
+CNIL-0386,2012-02-16,2012,Pre-GDPR,Political & non-profit,Political & non-profit,0,Amende,5000.0,th_cooperation,Cooperation with the CNIL
+CNIL-0386,2012-02-16,2012,Pre-GDPR,Political & non-profit,Political & non-profit,0,Amende,5000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0387,2012-01-12,2012,Pre-GDPR,Company,Real estate & construction,0,Amende,20000.0,th_data_subject_rights,Data subject rights
+CNIL-0387,2012-01-12,2012,Pre-GDPR,Company,Real estate & construction,0,Amende,20000.0,th_lawfulness_consent,Lawfulness & consent
+CNIL-0388,2011-12-11,2011,Pre-GDPR,Company,Energy & utilities,0,Avertissement,,th_minimisation,Data minimisation
+CNIL-0388,2011-12-11,2011,Pre-GDPR,Company,Energy & utilities,0,Avertissement,,th_sensitive_data,Sensitive data
+CNIL-0389,2011-12-01,2011,Pre-GDPR,Company,Telecoms,0,Avertissement,,th_security,Data security
+CNIL-0390,2011-11-18,2011,Pre-GDPR,Company,Health,0,Avertissement,,th_security,Data security
+CNIL-0390,2011-11-18,2011,Pre-GDPR,Company,Health,0,Avertissement,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0391,2011-10-06,2011,Pre-GDPR,Company,Real estate & construction,0,Avertissement,,th_minimisation,Data minimisation
+CNIL-0391,2011-10-06,2011,Pre-GDPR,Company,Real estate & construction,0,Avertissement,,th_sensitive_data,Sensitive data
+CNIL-0392,2011-10-06,2011,Pre-GDPR,Company,Real estate & construction,0,Avertissement,,th_cooperation,Cooperation with the CNIL
+CNIL-0392,2011-10-06,2011,Pre-GDPR,Company,Real estate & construction,0,Avertissement,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0393,2011-09-21,2011,Pre-GDPR,Company,Tech & online services,0,Avertissement,,th_data_subject_rights,Data subject rights
+CNIL-0393,2011-09-21,2011,Pre-GDPR,Company,Tech & online services,0,Avertissement,,th_lawfulness_consent,Lawfulness & consent
+CNIL-0394,2011-07-21,2011,Pre-GDPR,Political & non-profit,Political & non-profit,0,Avertissement,,th_security,Data security
+CNIL-0395,2011-06-30,2011,Pre-GDPR,Company,Real estate & construction,0,Avertissement,,th_lawfulness_consent,Lawfulness & consent

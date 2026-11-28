@@ -1,0 +1,15 @@
+factor,variable,coef,p_value,multiplier
+Intercept,Intercept,-150.440415,,
+Public body (vs company),"C(actor, Treatment('Company'))[T.Public body]",0.115309,0.533771,1.304093
+Small actor (vs company),"C(actor, Treatment('Company'))[T.Small actor]",-0.303034,0.006052,0.497698
+Simplified procedure,simplified_procedure,-1.668833,0.0,0.021437
+Tech or telecom sector,tech_telecom,0.496536,0.000264,3.137156
+Fine comes with an injunction,with_injunction,0.209763,0.050581,1.620925
+Each additional year,year,0.077048,0.056815,1.19412
+Cookies breach,th_cookies,0.350707,0.017363,2.242368
+Security breach,th_security,-0.038684,0.772086,0.914778
+Direct marketing breach,th_prospecting,0.188232,0.213578,1.542524
+Sensitive data involved,th_sensitive_data,0.043583,0.803375,1.105563
+Lack of cooperation,th_cooperation,-0.240499,0.072019,0.574779
+Each additional breach theme,n_breach_themes,-0.009014,0.78988,0.979458
+Residual std (log10),resid_std,0.678579,,
