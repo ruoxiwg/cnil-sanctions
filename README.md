@@ -3,7 +3,7 @@
 > **Personal project** · Data analysis of the sanctions of the CNIL, the French data protection authority (2011–2026)
 > Who gets fined, for what, how much — and what happens when the fine is taken to court.
 
-![Cover](images/dashboard/00_cover.png)
+![Cover](https://public.tableau.com/views/CNILSanctions/Cover.png?:display_static_image=y&:showVizHome=no)
 
 ### 🔗 [**Explore the interactive dashboard (Tableau Public)**](https://public.tableau.com/app/profile/ruoxi.wang6272/viz/CNILSanctions/Cover)
 
@@ -94,15 +94,15 @@ The GDPR allows fines of up to **€20M or 4% of worldwide turnover**. These cei
 
 ## 💡 Key Insights
 
-The dashboard has 8 pages. Below, each page is explained in plain words: what it shows, how to read it, and what it means.
+The dashboard has 8 pages. Each page has a descriptive title and a **Key findings** box at the bottom. Below, each page is explained in plain words: what it shows, how to read it, and what it means.
 
 > **Two words used everywhere**
 > - **Median**: the value in the middle. Half of the fines are below it, half above. It is more honest than the average here, because a few huge fines would pull the average up.
 > - **Log scale**: on some charts, each step on the axis multiplies the value by 10 (€10k → €100k → €1M…). It is the only way to show a €3,000 fine and a €100M fine on the same chart.
 
-### 1. Ten fines make up 87% of the money
+### 1. Overview — CNIL fines at a glance, 2011–2026
 
-![Overview](images/dashboard/01_overview.png)
+![Overview](https://public.tableau.com/views/CNILSanctions/1Overview.png?:display_static_image=y&:showVizHome=no)
 
 **What the page shows.** Four headline numbers at the top, then the number of CNIL decisions per year since 2011. Each bar is split in two: dark blue for the *ordinary* procedure, light blue for the *simplified* procedure.
 
@@ -112,11 +112,16 @@ The dashboard has 8 pages. Below, each page is explained in plain words: what it
 - In the ordinary procedure, the "typical" fine (the median) is **€305k**.
 - The bars show a turning point: from about 15 decisions a year until 2021, the CNIL went to **more than 80 a year** in 2024 and 2025. Almost all the extra decisions are light blue.
 
+**Key findings**
+- 10 fines = 87% of the €1.2bn fined since the GDPR
+- Simplified procedure dominant since 2023
+- Most fines now: a few thousand euros
+
 **What it means.** The simplified procedure, created in 2022, lets the CNIL handle simple cases quickly, with fines capped at €20,000. The CNIL now sanctions many more organisations, but mostly with small fines. There are two very different worlds: a handful of huge fines that make the headlines, and hundreds of small ones that nobody hears about.
 
-### 2. Tech pays two thirds of the total
+### 2. Who pays — fines by sector and type of organisation
 
-![Who pays](images/dashboard/02_who_pays.png)
+![Who pays](https://public.tableau.com/views/CNILSanctions/2Whopays.png?:display_static_image=y&:showVizHome=no)
 
 **What the page shows.**
 - *Left:* each sector's share of all the money fined since the GDPR.
@@ -127,11 +132,16 @@ The dashboard has 8 pages. Below, each page is explained in plain words: what it
 - A company sanctioned in the ordinary procedure typically pays around **€390k**; in the simplified procedure, around **€10k**: almost 40 times less.
 - Doctors, lawyers and private individuals typically pay a few thousand euros, whatever the procedure.
 
+**Key findings**
+- Tech & online services: two thirds of all fines
+- Retail and telecoms far behind
+- Individuals and small bodies: small fines, simplified procedure
+
 **What it means.** The total is driven by a few big tech players. But for most organisations (a doctor's office, a small business, a town hall), a CNIL fine is a few thousand euros, not millions.
 
-### 3. Cookies are not the most common breach, but the most expensive
+### 3. What is sanctioned — breaches cited in GDPR fines
 
-![What is sanctioned](images/dashboard/03_what_is_sanctioned.png)
+![What is sanctioned](https://public.tableau.com/views/CNILSanctions/3Whatissanctioned.png?:display_static_image=y&:showVizHome=no)
 
 **What the page shows.** A CNIL decision usually lists several breaches (for example "no information given to users" + "data kept too long"). I grouped them into 16 themes.
 - *Left:* how many GDPR fines cite each theme.
@@ -141,11 +151,15 @@ The dashboard has 8 pages. Below, each page is explained in plain words: what it
 - The breaches cited most often are basic ones: **not informing people** about how their data is used (104 fines) and **having no legal basis** to use the data (102 fines).
 - **Cookies** (the trackers placed by websites, with or without consent) are cited in only 50 fines, but when they are, the median fine is **€3.25M**: more than five times any other theme.
 
+**Key findings**
+- Most cited: transparency and lawful basis
+- Most expensive: cookies (median €3.25M)
+
 **What it means.** The CNIL made cookies one of its priorities from 2020, and the big platforms that live on online advertising were the main target. That is where the largest fines come from.
 
-### 4. Bigger companies pay more, but far less than proportionally
+### 4. Company size — company size and fine amount
 
-![Company size](images/dashboard/04_company_size.png)
+![Company size](https://public.tableau.com/views/CNILSanctions/4Companysize.png?:display_static_image=y&:showVizHome=no)
 
 **What the page shows.** Each dot is a fine for which the decision states the company's annual turnover (its revenue). Horizontally: the turnover. Vertically: the fine. Both axes are on a log scale. The brass line is the **legal maximum** set by the GDPR: €20M, or 4% of turnover for big companies.
 
@@ -155,13 +169,18 @@ The dashboard has 8 pages. Below, each page is explained in plain words: what it
 - The typical fine is **0.42% of turnover**, ten times less than the 4% everyone talks about.
 - **No dot crosses the brass line**: no fine has ever reached the legal maximum.
 
+**Key findings**
+- 10× bigger company → about 4× higher fine (elasticity 0.62)
+- Median fine: 0.42% of turnover, far below the 4% cap
+- No fine reaches the legal ceiling
+
 **What it means.** In proportion to their size, big companies are fined less than small ones. The "4% of turnover" threat is a ceiling, never actually used.
 
 *Caveat:* the CNIL hides the turnover in about 60% of its decisions, so this chart is based on 29 cases only.
 
-### 5. The procedure weighs more than anything else
+### 5. The model — what drives the amount of a fine
 
-![Model](images/dashboard/05_model.png)
+![Model](https://public.tableau.com/views/CNILSanctions/5Themodel.png?:display_static_image=y&:showVizHome=no)
 
 **What the page shows.** The result of a statistical model (a *regression*). Its job is to separate the effect of each factor, *all else being equal*. For example: two identical cases, except that one company is in tech and the other is not. How much more does the tech company pay?
 
@@ -176,13 +195,17 @@ The dashboard has 8 pages. Below, each page is explained in plain words: what it
 | Cookie breach | **×2.2** | about **twice as much** |
 | Tech or telecom sector | **×3.1** | about **three times as much** |
 
+**Key findings**
+- Simplified procedure: fine divided by about 50
+- Tech or telecom sector: about ×3 · Cookies breach: about ×2
+
 **What it means.** The first question that sets the size of a fine is not *what* the organisation did wrong, but *which procedure* the CNIL chose. Then come the sector and the type of breach.
 
 *Caveat:* this shows links, not causes. The CNIL uses the simplified procedure for the least serious cases, so part of the "÷50" reflects how serious the case was.
 
-### 6. Big fines get appealed, and they hold
+### 6. Appeals — appeals before the Conseil d'État
 
-![Appeals](images/dashboard/06_appeals.png)
+![Appeals](https://public.tableau.com/views/CNILSanctions/6Appeals.png?:display_static_image=y&:showVizHome=no)
 
 **What the page shows.** A company that disagrees with its sanction can take it to the **Conseil d'État**, France's highest administrative court. The court can confirm the sanction, lower the fine or cancel it.
 - *Left:* the share of fines taken to the court, by size of fine.
@@ -194,15 +217,25 @@ The dashboard has 8 pages. Below, each page is explained in plain words: what it
 - In total, appeals lowered the fines by only about **5%**. Almost all of it comes from one case: Amazon France Logistique, whose fine went from €32M to €15M.
 - A court decision takes about **21 months**.
 
+**Key findings**
+- Appealed: about half of fines ≥ €10M vs 6% under €100k
+- 40 appeals judged: 35 upheld, 4 reduced, 1 annulled
+- Fines cut by ~5% overall · about 21 months per appeal
+
 **What it means.** Going to court is expensive, so only companies with a lot at stake do it. And it rarely pays off: the CNIL's fines are solid.
 
 ---
 
 ## 🎯 Takeaways
 
-![Takeaways](images/dashboard/07_takeaways.png)
+![Takeaways](https://public.tableau.com/views/CNILSanctions/7Takeaways.png?:display_static_image=y&:showVizHome=no)
 
-> *Procedure and size set the price more than the breach itself.*
+**Key takeaways**
+- Procedure and size set the price more than the breach
+- 10 fines = 87% of the €1.2bn fined since 2018
+- Simplified procedure: fine divided by about 50
+- Fines grow with size, but less than proportionally
+- 35 of the 40 sanctions appealed were upheld
 
 In one sentence: a GDPR fine is usually small, unless you are a large tech platform caught on cookies in the ordinary procedure. And once it is decided, it is very unlikely to go away in court.
 
